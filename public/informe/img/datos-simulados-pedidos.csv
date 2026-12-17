@@ -1,0 +1,1006 @@
+pedido,fecha,hora,dia_semana,cliente,localidad,productos,unidades,total,medio_pago,estado,minutos_entrega
+AG-000001,2026-09-01,15,mar,C0001,Hudson,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,2,244000,Efectivo,Entregado,119
+AG-000002,2026-09-01,18,mar,C0002,Quilmes,1x Carga GLP 45 kg | 2x Carga GLP 45 kg,3,342000,Efectivo,Entregado,109
+AG-000003,2026-09-01,21,mar,C0003,Quilmes,3x Garrafa chapa 10 kg (solo envase),3,276000,Mercado Pago,Entregado,99
+AG-000004,2026-09-01,12,mar,C0004,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,74
+AG-000005,2026-09-01,16,mar,C0005,Quilmes,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Efectivo,Entregado,118
+AG-000006,2026-09-01,20,mar,C0006,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,100
+AG-000007,2026-09-01,14,mar,C0005,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,34
+AG-000008,2026-09-01,20,mar,C0007,La Plata,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,100
+AG-000009,2026-09-01,11,mar,C0008,Hudson,2x Garrafa plástica 10 kg + carga | 3x Carga GLP 10 kg,5,520000,Efectivo,Entregado,43
+AG-000010,2026-09-01,17,mar,C0009,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Cancelado,
+AG-000011,2026-09-01,14,mar,C0010,La Plata,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,107
+AG-000012,2026-09-01,20,mar,C0011,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,146
+AG-000013,2026-09-01,9,mar,C0012,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,131
+AG-000014,2026-09-01,18,mar,C0013,Hudson,1x Carga GLP 10 kg | 2x Garrafa chapa 10 kg + carga,3,280000,Efectivo,Entregado,128
+AG-000015,2026-09-01,14,mar,C0014,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,129
+AG-000016,2026-09-01,15,mar,C0015,Quilmes,1x Carga GLP 10 kg | 3x Garrafa plástica 10 kg + carga,4,668000,Mercado Pago,Entregado,134
+AG-000017,2026-09-02,8,mié,C0016,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,39
+AG-000018,2026-09-02,10,mié,C0017,Florencio Varela,1x Carga GLP 45 kg | 1x Carga GLP 45 kg,2,228000,Efectivo,Cancelado,
+AG-000019,2026-09-02,10,mié,C0018,Hudson,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,92
+AG-000020,2026-09-02,11,mié,C0019,Florencio Varela,1x Tubo 45 kg + carga,1,482000,Mercado Pago,Entregado,89
+AG-000021,2026-09-02,19,mié,C0020,Hudson,1x Carga GLP 10 kg | 3x Carga GLP 10 kg,4,128000,Efectivo,Entregado,85
+AG-000022,2026-09-02,15,mié,C0021,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,91
+AG-000023,2026-09-02,19,mié,C0022,Hudson,1x Carga GLP 10 kg | 1x Garrafa plástica 10 kg + carga,2,244000,Mercado Pago,Entregado,108
+AG-000024,2026-09-02,16,mié,C0023,Hudson,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,144
+AG-000025,2026-09-02,18,mié,C0002,Hudson,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Efectivo,Entregado,117
+AG-000026,2026-09-02,19,mié,C0024,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,128
+AG-000027,2026-09-03,12,jue,C0025,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,58
+AG-000028,2026-09-03,14,jue,C0026,Hudson,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,39
+AG-000029,2026-09-03,18,jue,C0027,Hudson,1x Carga GLP 10 kg | 3x Garrafa chapa 10 kg + carga,4,404000,Mercado Pago,Entregado,164
+AG-000030,2026-09-03,19,jue,C0028,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,129
+AG-000031,2026-09-03,17,jue,C0029,Berazategui,1x Carga GLP 45 kg | 1x Carga GLP 45 kg,2,228000,Efectivo,Entregado,105
+AG-000032,2026-09-03,8,jue,C0018,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,132
+AG-000033,2026-09-03,20,jue,C0030,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,121
+AG-000034,2026-09-03,18,jue,C0031,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,118
+AG-000035,2026-09-03,15,jue,C0032,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,105
+AG-000036,2026-09-03,11,jue,C0033,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,82
+AG-000037,2026-09-03,10,jue,C0027,Hudson,2x Tubo 45 kg + carga,2,964000,Efectivo,Entregado,71
+AG-000038,2026-09-03,9,jue,C0034,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Cancelado,
+AG-000039,2026-09-04,16,vie,C0035,Quilmes,3x Garrafa chapa 10 kg (solo envase),3,276000,Efectivo,Entregado,152
+AG-000040,2026-09-04,9,vie,C0036,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,108
+AG-000041,2026-09-04,12,vie,C0037,Quilmes,1x Garrafa plástica 10 kg (solo envase) | 1x Garrafa chapa 10 kg + carga,2,304000,Efectivo,Entregado,116
+AG-000042,2026-09-04,21,vie,C0038,Berazategui,1x Garrafa plástica 10 kg (solo envase) | 1x Carga GLP 10 kg,2,212000,Efectivo,Entregado,149
+AG-000043,2026-09-04,9,vie,C0024,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,65
+AG-000044,2026-09-04,13,vie,C0005,La Plata,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,116
+AG-000045,2026-09-04,16,vie,C0039,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,54
+AG-000046,2026-09-04,12,vie,C0040,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,119
+AG-000047,2026-09-04,17,vie,C0041,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,143
+AG-000048,2026-09-04,17,vie,C0042,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,120
+AG-000049,2026-09-04,20,vie,C0043,Berazategui,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,151
+AG-000050,2026-09-04,17,vie,C0044,La Plata,2x Garrafa chapa 10 kg (solo envase),2,184000,Efectivo,Entregado,101
+AG-000051,2026-09-04,20,vie,C0045,Florencio Varela,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Efectivo,Entregado,145
+AG-000052,2026-09-04,19,vie,C0046,Berazategui,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,94
+AG-000053,2026-09-05,9,sáb,C0047,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,55
+AG-000054,2026-09-05,12,sáb,C0048,Quilmes,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,104
+AG-000055,2026-09-05,10,sáb,C0049,La Plata,3x Garrafa chapa 10 kg + carga,3,372000,Efectivo,Entregado,71
+AG-000056,2026-09-05,19,sáb,C0050,Berazategui,1x Garrafa plástica 10 kg + carga | 2x Carga GLP 10 kg,3,276000,Efectivo,Entregado,151
+AG-000057,2026-09-05,19,sáb,C0051,Florencio Varela,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,120
+AG-000058,2026-09-05,9,sáb,C0052,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,69
+AG-000059,2026-09-05,19,sáb,C0053,Hudson,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,150
+AG-000060,2026-09-05,14,sáb,C0054,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,120
+AG-000061,2026-09-05,15,sáb,C0055,La Plata,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,78
+AG-000062,2026-09-05,21,sáb,C0056,Florencio Varela,1x Garrafa chapa 10 kg + carga | 1x Garrafa plástica 10 kg + carga,2,336000,Mercado Pago,Entregado,113
+AG-000063,2026-09-05,10,sáb,C0057,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,101
+AG-000064,2026-09-05,15,sáb,C0058,Quilmes,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,110
+AG-000065,2026-09-05,17,sáb,C0059,Hudson,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,105
+AG-000066,2026-09-05,14,sáb,C0060,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,111
+AG-000067,2026-09-05,13,sáb,C0056,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,133
+AG-000068,2026-09-05,11,sáb,C0058,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,81
+AG-000069,2026-09-05,14,sáb,C0061,Quilmes,1x Tubo 45 kg + carga,1,482000,Mercado Pago,Entregado,79
+AG-000070,2026-09-06,13,dom,C0062,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,108
+AG-000071,2026-09-06,13,dom,C0063,La Plata,1x Carga GLP 45 kg | 2x Garrafa chapa 10 kg + carga,3,362000,Mercado Pago,Entregado,111
+AG-000072,2026-09-06,18,dom,C0064,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Mercado Pago,Cancelado,
+AG-000073,2026-09-06,14,dom,C0065,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,110
+AG-000074,2026-09-06,9,dom,C0051,Florencio Varela,3x Carga GLP 45 kg,3,342000,Mercado Pago,Entregado,116
+AG-000075,2026-09-06,17,dom,C0043,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,36
+AG-000076,2026-09-06,15,dom,C0066,Florencio Varela,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,89
+AG-000077,2026-09-06,13,dom,C0028,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,50
+AG-000078,2026-09-06,20,dom,C0022,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,138
+AG-000079,2026-09-06,18,dom,C0014,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,115
+AG-000080,2026-09-06,20,dom,C0067,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,146
+AG-000081,2026-09-06,12,dom,C0068,La Plata,1x Tubo 45 kg + carga,1,482000,Efectivo,Cancelado,
+AG-000082,2026-09-06,19,dom,C0069,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,124
+AG-000083,2026-09-06,14,dom,C0070,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,118
+AG-000084,2026-09-06,18,dom,C0071,Quilmes,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,104
+AG-000085,2026-09-07,15,lun,C0026,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,94
+AG-000086,2026-09-07,19,lun,C0072,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,102
+AG-000087,2026-09-07,10,lun,C0073,Quilmes,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,66
+AG-000088,2026-09-07,16,lun,C0074,Florencio Varela,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,92
+AG-000089,2026-09-07,15,lun,C0075,Florencio Varela,2x Garrafa plástica 10 kg (solo envase),2,360000,Efectivo,Entregado,25
+AG-000090,2026-09-07,15,lun,C0076,Quilmes,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Mercado Pago,Entregado,107
+AG-000091,2026-09-07,10,lun,C0077,Quilmes,1x Carga GLP 45 kg | 2x Carga GLP 45 kg,3,342000,Mercado Pago,Entregado,87
+AG-000092,2026-09-07,18,lun,C0078,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,168
+AG-000093,2026-09-07,8,lun,C0079,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,85
+AG-000094,2026-09-07,10,lun,C0050,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,79
+AG-000095,2026-09-07,11,lun,C0080,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,76
+AG-000096,2026-09-07,10,lun,C0081,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,150
+AG-000097,2026-09-08,11,mar,C0082,La Plata,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,91
+AG-000098,2026-09-08,16,mar,C0083,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,46
+AG-000099,2026-09-08,20,mar,C0084,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,159
+AG-000100,2026-09-08,15,mar,C0085,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,109
+AG-000101,2026-09-08,14,mar,C0086,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,93
+AG-000102,2026-09-08,18,mar,C0009,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,135
+AG-000103,2026-09-08,10,mar,C0087,La Plata,3x Carga GLP 10 kg | 2x Carga GLP 10 kg,5,160000,Efectivo,Entregado,38
+AG-000104,2026-09-08,10,mar,C0088,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,86
+AG-000105,2026-09-08,14,mar,C0024,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,105
+AG-000106,2026-09-08,16,mar,C0089,Hudson,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,95
+AG-000107,2026-09-09,16,mié,C0090,Hudson,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,79
+AG-000108,2026-09-09,9,mié,C0091,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,83
+AG-000109,2026-09-09,18,mié,C0092,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,119
+AG-000110,2026-09-09,12,mié,C0093,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,162
+AG-000111,2026-09-09,13,mié,C0094,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,69
+AG-000112,2026-09-09,13,mié,C0095,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,83
+AG-000113,2026-09-09,12,mié,C0096,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Mercado Pago,Entregado,126
+AG-000114,2026-09-09,9,mié,C0028,Quilmes,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Efectivo,Entregado,59
+AG-000115,2026-09-09,9,mié,C0097,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,124
+AG-000116,2026-09-09,17,mié,C0098,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,25
+AG-000117,2026-09-10,18,jue,C0099,Quilmes,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Efectivo,Entregado,133
+AG-000118,2026-09-10,13,jue,C0074,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,108
+AG-000119,2026-09-10,14,jue,C0100,La Plata,2x Carga GLP 45 kg | 1x Carga GLP 10 kg,3,260000,Mercado Pago,Entregado,109
+AG-000120,2026-09-10,20,jue,C0101,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 45 kg,2,326000,Mercado Pago,Entregado,66
+AG-000121,2026-09-10,14,jue,C0029,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,73
+AG-000122,2026-09-10,16,jue,C0102,La Plata,2x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,3,188000,Efectivo,Entregado,75
+AG-000123,2026-09-10,21,jue,C0103,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,200
+AG-000124,2026-09-10,13,jue,C0059,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,65
+AG-000125,2026-09-10,10,jue,C0104,Berazategui,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,112
+AG-000126,2026-09-10,11,jue,C0105,Berazategui,1x Carga GLP 45 kg | 2x Carga GLP 10 kg,3,178000,Efectivo,Entregado,71
+AG-000127,2026-09-10,11,jue,C0106,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,109
+AG-000128,2026-09-11,15,vie,C0107,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,75
+AG-000129,2026-09-11,18,vie,C0108,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,101
+AG-000130,2026-09-11,17,vie,C0109,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,69
+AG-000131,2026-09-11,18,vie,C0005,Hudson,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,110
+AG-000132,2026-09-11,14,vie,C0110,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,70
+AG-000133,2026-09-11,15,vie,C0111,Berazategui,3x Carga GLP 45 kg,3,342000,Efectivo,Entregado,88
+AG-000134,2026-09-11,12,vie,C0112,Florencio Varela,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,40
+AG-000135,2026-09-11,19,vie,C0113,La Plata,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,172
+AG-000136,2026-09-11,12,vie,C0114,Quilmes,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,111
+AG-000137,2026-09-11,11,vie,C0088,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,117
+AG-000138,2026-09-11,8,vie,C0115,La Plata,2x Carga GLP 10 kg | 1x Garrafa chapa 10 kg (solo envase),3,156000,Efectivo,Entregado,87
+AG-000139,2026-09-12,11,sáb,C0116,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,112
+AG-000140,2026-09-12,8,sáb,C0117,Berazategui,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,2,156000,Efectivo,Entregado,83
+AG-000141,2026-09-12,11,sáb,C0118,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,2,244000,Mercado Pago,Entregado,87
+AG-000142,2026-09-12,14,sáb,C0119,La Plata,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,118
+AG-000143,2026-09-12,9,sáb,C0120,Berazategui,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,113
+AG-000144,2026-09-12,13,sáb,C0121,Quilmes,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,103
+AG-000145,2026-09-12,21,sáb,C0114,Hudson,2x Carga GLP 10 kg | 2x Garrafa chapa 10 kg + carga,4,312000,Efectivo,Cancelado,
+AG-000146,2026-09-12,15,sáb,C0122,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,74
+AG-000147,2026-09-12,11,sáb,C0123,Florencio Varela,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,53
+AG-000148,2026-09-12,19,sáb,C0075,Quilmes,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,163
+AG-000149,2026-09-12,12,sáb,C0124,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,103
+AG-000150,2026-09-12,12,sáb,C0125,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,80
+AG-000151,2026-09-12,21,sáb,C0126,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,149
+AG-000152,2026-09-12,21,sáb,C0127,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,162
+AG-000153,2026-09-12,12,sáb,C0128,La Plata,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Cancelado,
+AG-000154,2026-09-12,18,sáb,C0129,Hudson,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,73
+AG-000155,2026-09-12,12,sáb,C0130,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,89
+AG-000156,2026-09-12,13,sáb,C0046,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,102
+AG-000157,2026-09-12,17,sáb,C0131,Berazategui,1x Carga GLP 45 kg | 1x Garrafa chapa 10 kg + carga,2,238000,Mercado Pago,Entregado,80
+AG-000158,2026-09-13,11,dom,C0033,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,114
+AG-000159,2026-09-13,18,dom,C0076,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,162
+AG-000160,2026-09-13,14,dom,C0132,Florencio Varela,3x Garrafa plástica 10 kg + carga,3,636000,Efectivo,Entregado,110
+AG-000161,2026-09-13,10,dom,C0032,Quilmes,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,153
+AG-000162,2026-09-13,21,dom,C0133,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Cancelado,
+AG-000163,2026-09-13,10,dom,C0001,Quilmes,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,108
+AG-000164,2026-09-13,18,dom,C0134,Hudson,1x Garrafa plástica 10 kg (solo envase),1,180000,Mercado Pago,Entregado,69
+AG-000165,2026-09-13,13,dom,C0059,Florencio Varela,1x Carga GLP 10 kg | 3x Garrafa chapa 10 kg + carga,4,404000,Efectivo,Entregado,92
+AG-000166,2026-09-13,11,dom,C0135,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,53
+AG-000167,2026-09-13,13,dom,C0136,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,145
+AG-000168,2026-09-13,17,dom,C0137,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,66
+AG-000169,2026-09-13,21,dom,C0138,Quilmes,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Mercado Pago,Entregado,128
+AG-000170,2026-09-13,14,dom,C0139,Quilmes,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,71
+AG-000171,2026-09-13,14,dom,C0140,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,77
+AG-000172,2026-09-14,14,lun,C0141,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,146
+AG-000173,2026-09-14,19,lun,C0142,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,84
+AG-000174,2026-09-14,9,lun,C0143,Florencio Varela,2x Garrafa chapa 10 kg (solo envase) | 1x Carga GLP 10 kg,3,216000,Efectivo,Entregado,84
+AG-000175,2026-09-14,18,lun,C0144,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,124
+AG-000176,2026-09-14,18,lun,C0046,Florencio Varela,1x Garrafa plástica 10 kg + carga | 3x Carga GLP 10 kg,4,308000,Efectivo,Entregado,88
+AG-000177,2026-09-14,11,lun,C0134,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,91
+AG-000178,2026-09-14,18,lun,C0120,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,141
+AG-000179,2026-09-14,19,lun,C0145,Berazategui,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Efectivo,Entregado,104
+AG-000180,2026-09-14,17,lun,C0146,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,135
+AG-000181,2026-09-14,11,lun,C0147,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,119
+AG-000182,2026-09-14,10,lun,C0135,Quilmes,2x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,3,362000,Mercado Pago,Entregado,71
+AG-000183,2026-09-15,10,mar,C0148,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,130
+AG-000184,2026-09-15,15,mar,C0025,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,90
+AG-000185,2026-09-15,9,mar,C0149,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,69
+AG-000186,2026-09-15,19,mar,C0150,Berazategui,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,103
+AG-000187,2026-09-15,10,mar,C0151,Berazategui,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Efectivo,Cancelado,
+AG-000188,2026-09-15,11,mar,C0152,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,93
+AG-000189,2026-09-15,9,mar,C0153,Berazategui,2x Garrafa plástica 10 kg (solo envase) | 2x Carga GLP 10 kg,4,424000,Efectivo,Entregado,92
+AG-000190,2026-09-15,21,mar,C0154,Florencio Varela,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,147
+AG-000191,2026-09-15,12,mar,C0044,Florencio Varela,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,115
+AG-000192,2026-09-15,18,mar,C0155,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,86
+AG-000193,2026-09-15,17,mar,C0156,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,71
+AG-000194,2026-09-15,10,mar,C0157,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,108
+AG-000195,2026-09-15,18,mar,C0158,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,100
+AG-000196,2026-09-15,18,mar,C0159,Florencio Varela,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,150
+AG-000197,2026-09-15,11,mar,C0160,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,72
+AG-000198,2026-09-16,17,mié,C0079,Berazategui,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,61
+AG-000199,2026-09-16,11,mié,C0161,Florencio Varela,1x Tubo 45 kg + carga,1,482000,Mercado Pago,Cancelado,
+AG-000200,2026-09-16,19,mié,C0162,La Plata,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,119
+AG-000201,2026-09-16,21,mié,C0163,La Plata,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,137
+AG-000202,2026-09-16,20,mié,C0164,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,76
+AG-000203,2026-09-16,15,mié,C0165,Berazategui,1x Tubo 45 kg + carga | 1x Garrafa chapa 10 kg + carga,2,606000,Efectivo,Entregado,98
+AG-000204,2026-09-16,11,mié,C0166,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,92
+AG-000205,2026-09-16,14,mié,C0167,Hudson,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,56
+AG-000206,2026-09-16,13,mié,C0168,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,92
+AG-000207,2026-09-16,14,mié,C0169,Florencio Varela,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,130
+AG-000208,2026-09-17,18,jue,C0170,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,102
+AG-000209,2026-09-17,19,jue,C0171,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,130
+AG-000210,2026-09-17,10,jue,C0052,Hudson,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Cancelado,
+AG-000211,2026-09-17,14,jue,C0172,Berazategui,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,107
+AG-000212,2026-09-17,13,jue,C0173,Berazategui,2x Tubo 45 kg + carga | 3x Carga GLP 45 kg,5,1306000,Efectivo,Entregado,102
+AG-000213,2026-09-17,11,jue,C0174,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,106
+AG-000214,2026-09-17,13,jue,C0175,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,136
+AG-000215,2026-09-17,9,jue,C0058,La Plata,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,123
+AG-000216,2026-09-17,11,jue,C0115,Hudson,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,76
+AG-000217,2026-09-17,12,jue,C0041,La Plata,2x Garrafa chapa 10 kg (solo envase),2,184000,Efectivo,Entregado,40
+AG-000218,2026-09-18,18,vie,C0176,Quilmes,1x Tubo 45 kg + carga | 1x Carga GLP 10 kg,2,514000,Efectivo,Entregado,164
+AG-000219,2026-09-18,13,vie,C0177,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,118
+AG-000220,2026-09-18,17,vie,C0178,Berazategui,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,90
+AG-000221,2026-09-18,17,vie,C0179,La Plata,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,76
+AG-000222,2026-09-18,9,vie,C0180,Hudson,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,71
+AG-000223,2026-09-18,15,vie,C0162,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,106
+AG-000224,2026-09-18,20,vie,C0181,Quilmes,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,132
+AG-000225,2026-09-18,16,vie,C0182,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,121
+AG-000226,2026-09-18,12,vie,C0183,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,105
+AG-000227,2026-09-18,12,vie,C0085,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,68
+AG-000228,2026-09-19,18,sáb,C0184,Florencio Varela,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,108
+AG-000229,2026-09-19,9,sáb,C0185,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,105
+AG-000230,2026-09-19,10,sáb,C0186,Quilmes,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,137
+AG-000231,2026-09-19,20,sáb,C0187,Hudson,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,96
+AG-000232,2026-09-19,20,sáb,C0188,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,151
+AG-000233,2026-09-19,8,sáb,C0129,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,91
+AG-000234,2026-09-19,11,sáb,C0189,Berazategui,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,112
+AG-000235,2026-09-19,13,sáb,C0190,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,118
+AG-000236,2026-09-19,15,sáb,C0191,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Cancelado,
+AG-000237,2026-09-19,19,sáb,C0192,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,99
+AG-000238,2026-09-19,16,sáb,C0041,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,61
+AG-000239,2026-09-19,19,sáb,C0193,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,129
+AG-000240,2026-09-19,16,sáb,C0194,Berazategui,1x Garrafa chapa 10 kg (solo envase) | 2x Carga GLP 10 kg,3,156000,Efectivo,Entregado,89
+AG-000241,2026-09-19,10,sáb,C0195,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,76
+AG-000242,2026-09-19,11,sáb,C0196,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,84
+AG-000243,2026-09-19,18,sáb,C0073,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,99
+AG-000244,2026-09-19,11,sáb,C0197,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,76
+AG-000245,2026-09-19,8,sáb,C0080,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,97
+AG-000246,2026-09-19,8,sáb,C0198,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,92
+AG-000247,2026-09-20,15,dom,C0199,Quilmes,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,2,156000,Efectivo,Entregado,81
+AG-000248,2026-09-20,15,dom,C0200,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,101
+AG-000249,2026-09-20,20,dom,C0201,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,45
+AG-000250,2026-09-20,15,dom,C0202,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,103
+AG-000251,2026-09-20,8,dom,C0203,La Plata,2x Garrafa plástica 10 kg + carga | 1x Garrafa chapa 10 kg + carga,3,548000,Efectivo,Entregado,82
+AG-000252,2026-09-20,18,dom,C0204,Florencio Varela,3x Carga GLP 45 kg | 1x Carga GLP 10 kg,4,374000,Efectivo,Entregado,130
+AG-000253,2026-09-20,16,dom,C0205,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,101
+AG-000254,2026-09-20,11,dom,C0206,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,60
+AG-000255,2026-09-20,12,dom,C0207,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,84
+AG-000256,2026-09-20,9,dom,C0087,Florencio Varela,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,101
+AG-000257,2026-09-20,10,dom,C0208,Florencio Varela,1x Carga GLP 10 kg | 1x Carga GLP 45 kg,2,146000,Efectivo,Entregado,91
+AG-000258,2026-09-20,16,dom,C0209,Hudson,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,70
+AG-000259,2026-09-20,10,dom,C0210,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Mercado Pago,Entregado,128
+AG-000260,2026-09-21,9,lun,C0211,Quilmes,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Efectivo,Entregado,101
+AG-000261,2026-09-21,10,lun,C0212,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,66
+AG-000262,2026-09-21,18,lun,C0084,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,107
+AG-000263,2026-09-21,18,lun,C0213,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,84
+AG-000264,2026-09-21,8,lun,C0214,Berazategui,1x Carga GLP 10 kg | 3x Carga GLP 10 kg,4,128000,Efectivo,Entregado,130
+AG-000265,2026-09-21,9,lun,C0215,La Plata,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,91
+AG-000266,2026-09-21,20,lun,C0216,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,88
+AG-000267,2026-09-21,18,lun,C0200,Berazategui,2x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,3,456000,Mercado Pago,Entregado,139
+AG-000268,2026-09-21,17,lun,C0217,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,47
+AG-000269,2026-09-21,16,lun,C0039,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,74
+AG-000270,2026-09-22,12,mar,C0109,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,118
+AG-000271,2026-09-22,13,mar,C0218,Berazategui,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,144
+AG-000272,2026-09-22,14,mar,C0035,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,85
+AG-000273,2026-09-22,10,mar,C0013,Berazategui,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,96
+AG-000274,2026-09-22,14,mar,C0219,La Plata,1x Carga GLP 10 kg | 2x Garrafa chapa 10 kg (solo envase),3,216000,Efectivo,Entregado,148
+AG-000275,2026-09-22,18,mar,C0220,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,95
+AG-000276,2026-09-22,19,mar,C0031,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Cancelado,
+AG-000277,2026-09-22,19,mar,C0221,Berazategui,3x Carga GLP 10 kg | 1x Carga GLP 10 kg,4,128000,Mercado Pago,Entregado,102
+AG-000278,2026-09-22,16,mar,C0101,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,90
+AG-000279,2026-09-22,11,mar,C0222,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,103
+AG-000280,2026-09-23,9,mié,C0223,Quilmes,1x Carga GLP 45 kg | 2x Carga GLP 10 kg,3,178000,Mercado Pago,Entregado,64
+AG-000281,2026-09-23,9,mié,C0224,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,67
+AG-000282,2026-09-23,12,mié,C0225,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Mercado Pago,Entregado,90
+AG-000283,2026-09-23,11,mié,C0226,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,69
+AG-000284,2026-09-23,13,mié,C0085,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Mercado Pago,Entregado,102
+AG-000285,2026-09-23,20,mié,C0227,Hudson,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,106
+AG-000286,2026-09-23,21,mié,C0228,Berazategui,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,135
+AG-000287,2026-09-23,16,mié,C0229,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,97
+AG-000288,2026-09-23,8,mié,C0230,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,82
+AG-000289,2026-09-23,16,mié,C0231,Hudson,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,105
+AG-000290,2026-09-24,18,jue,C0232,Florencio Varela,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,109
+AG-000291,2026-09-24,14,jue,C0233,La Plata,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,2,156000,Efectivo,Entregado,105
+AG-000292,2026-09-24,18,jue,C0234,Berazategui,2x Garrafa plástica 10 kg (solo envase) | 1x Carga GLP 10 kg,3,392000,Mercado Pago,Entregado,94
+AG-000293,2026-09-24,20,jue,C0235,Berazategui,1x Garrafa plástica 10 kg (solo envase) | 1x Carga GLP 10 kg,2,212000,Mercado Pago,Entregado,105
+AG-000294,2026-09-24,15,jue,C0236,Florencio Varela,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,102
+AG-000295,2026-09-24,10,jue,C0237,Florencio Varela,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,93
+AG-000296,2026-09-24,19,jue,C0238,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,101
+AG-000297,2026-09-24,18,jue,C0239,Berazategui,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,86
+AG-000298,2026-09-24,10,jue,C0240,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,94
+AG-000299,2026-09-24,14,jue,C0163,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,84
+AG-000300,2026-09-24,14,jue,C0241,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,102
+AG-000301,2026-09-24,11,jue,C0176,Florencio Varela,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,67
+AG-000302,2026-09-24,10,jue,C0242,Berazategui,2x Garrafa plástica 10 kg (solo envase),2,360000,Mercado Pago,Entregado,87
+AG-000303,2026-09-24,10,jue,C0068,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,86
+AG-000304,2026-09-25,10,vie,C0243,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,41
+AG-000305,2026-09-25,10,vie,C0244,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,25
+AG-000306,2026-09-25,14,vie,C0036,La Plata,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,123
+AG-000307,2026-09-25,18,vie,C0245,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,126
+AG-000308,2026-09-25,19,vie,C0246,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,70
+AG-000309,2026-09-25,12,vie,C0247,Florencio Varela,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,123
+AG-000310,2026-09-25,9,vie,C0248,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Efectivo,Entregado,126
+AG-000311,2026-09-25,19,vie,C0117,Berazategui,3x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,4,404000,Efectivo,Entregado,78
+AG-000312,2026-09-25,15,vie,C0249,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,123
+AG-000313,2026-09-25,12,vie,C0250,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,135
+AG-000314,2026-09-25,9,vie,C0123,Quilmes,1x Garrafa plástica 10 kg (solo envase) | 2x Carga GLP 10 kg,3,244000,Mercado Pago,Entregado,77
+AG-000315,2026-09-25,19,vie,C0187,Quilmes,2x Carga GLP 45 kg | 1x Carga GLP 45 kg,3,342000,Mercado Pago,Entregado,118
+AG-000316,2026-09-26,20,sáb,C0251,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,132
+AG-000317,2026-09-26,19,sáb,C0134,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,85
+AG-000318,2026-09-26,12,sáb,C0078,Quilmes,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Mercado Pago,Entregado,97
+AG-000319,2026-09-26,11,sáb,C0011,Berazategui,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,98
+AG-000320,2026-09-26,12,sáb,C0252,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,78
+AG-000321,2026-09-26,14,sáb,C0103,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,111
+AG-000322,2026-09-26,20,sáb,C0253,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,76
+AG-000323,2026-09-26,16,sáb,C0254,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,91
+AG-000324,2026-09-26,20,sáb,C0255,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Mercado Pago,Entregado,100
+AG-000325,2026-09-26,16,sáb,C0256,Florencio Varela,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,128
+AG-000326,2026-09-26,20,sáb,C0257,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,136
+AG-000327,2026-09-26,18,sáb,C0258,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,115
+AG-000328,2026-09-26,11,sáb,C0259,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,142
+AG-000329,2026-09-27,15,dom,C0260,Hudson,2x Carga GLP 10 kg | 2x Carga GLP 10 kg,4,128000,Mercado Pago,Entregado,67
+AG-000330,2026-09-27,18,dom,C0261,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,94
+AG-000331,2026-09-27,9,dom,C0262,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,162
+AG-000332,2026-09-27,16,dom,C0263,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,83
+AG-000333,2026-09-27,9,dom,C0264,Hudson,1x Tubo 45 kg + carga | 3x Garrafa chapa 10 kg + carga,4,854000,Efectivo,Entregado,67
+AG-000334,2026-09-27,16,dom,C0137,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,109
+AG-000335,2026-09-27,8,dom,C0146,Berazategui,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Efectivo,Entregado,99
+AG-000336,2026-09-27,14,dom,C0265,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,112
+AG-000337,2026-09-27,18,dom,C0266,Berazategui,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,93
+AG-000338,2026-09-27,14,dom,C0044,La Plata,2x Garrafa plástica 10 kg + carga | 2x Carga GLP 10 kg,4,488000,Efectivo,Entregado,119
+AG-000339,2026-09-27,15,dom,C0267,Florencio Varela,1x Garrafa chapa 10 kg + carga | 2x Carga GLP 45 kg,3,352000,Mercado Pago,Entregado,182
+AG-000340,2026-09-27,20,dom,C0096,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,94
+AG-000341,2026-09-27,12,dom,C0268,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,125
+AG-000342,2026-09-27,18,dom,C0048,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,143
+AG-000343,2026-09-27,11,dom,C0269,Berazategui,2x Garrafa chapa 10 kg + carga | 1x Garrafa chapa 10 kg (solo envase),3,340000,Efectivo,Entregado,104
+AG-000344,2026-09-27,10,dom,C0270,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Cancelado,
+AG-000345,2026-09-28,18,lun,C0271,Hudson,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,109
+AG-000346,2026-09-28,12,lun,C0272,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,98
+AG-000347,2026-09-28,12,lun,C0223,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,79
+AG-000348,2026-09-28,12,lun,C0026,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,111
+AG-000349,2026-09-28,11,lun,C0273,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,48
+AG-000350,2026-09-28,10,lun,C0124,La Plata,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,94
+AG-000351,2026-09-28,8,lun,C0274,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,87
+AG-000352,2026-09-28,9,lun,C0275,Berazategui,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,45
+AG-000353,2026-09-28,11,lun,C0276,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,99
+AG-000354,2026-09-28,13,lun,C0277,Berazategui,1x Garrafa plástica 10 kg + carga | 2x Carga GLP 10 kg,3,276000,Mercado Pago,Entregado,95
+AG-000355,2026-09-29,21,mar,C0241,Berazategui,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg (solo envase),2,124000,Efectivo,Entregado,73
+AG-000356,2026-09-29,18,mar,C0278,Quilmes,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,131
+AG-000357,2026-09-29,11,mar,C0279,La Plata,2x Carga GLP 10 kg | 3x Garrafa plástica 10 kg + carga,5,700000,Mercado Pago,Entregado,48
+AG-000358,2026-09-29,15,mar,C0280,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,79
+AG-000359,2026-09-29,11,mar,C0281,Hudson,1x Carga GLP 45 kg | 1x Garrafa chapa 10 kg + carga,2,238000,Efectivo,Entregado,109
+AG-000360,2026-09-29,13,mar,C0282,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,134
+AG-000361,2026-09-29,18,mar,C0283,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,115
+AG-000362,2026-09-29,20,mar,C0182,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,134
+AG-000363,2026-09-29,19,mar,C0001,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,196
+AG-000364,2026-09-30,12,mié,C0284,Hudson,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,59
+AG-000365,2026-09-30,18,mié,C0285,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,124
+AG-000366,2026-09-30,18,mié,C0286,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,130
+AG-000367,2026-09-30,20,mié,C0287,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,167
+AG-000368,2026-09-30,20,mié,C0288,Quilmes,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,56
+AG-000369,2026-09-30,18,mié,C0289,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,120
+AG-000370,2026-09-30,17,mié,C0212,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,70
+AG-000371,2026-09-30,18,mié,C0157,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,100
+AG-000372,2026-09-30,17,mié,C0290,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Efectivo,Entregado,126
+AG-000373,2026-09-30,10,mié,C0238,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,127
+AG-000374,2026-09-30,17,mié,C0291,La Plata,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,2,156000,Mercado Pago,Entregado,179
+AG-000375,2026-09-30,10,mié,C0292,Quilmes,2x Carga GLP 10 kg | 3x Garrafa plástica 10 kg + carga,5,700000,Efectivo,Entregado,114
+AG-000376,2026-10-01,17,jue,C0274,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,71
+AG-000377,2026-10-01,20,jue,C0293,Hudson,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,106
+AG-000378,2026-10-01,19,jue,C0007,Florencio Varela,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,2,156000,Efectivo,Entregado,106
+AG-000379,2026-10-01,10,jue,C0151,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,129
+AG-000380,2026-10-01,18,jue,C0074,La Plata,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,67
+AG-000381,2026-10-01,12,jue,C0294,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,111
+AG-000382,2026-10-01,17,jue,C0007,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,52
+AG-000383,2026-10-01,17,jue,C0151,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,117
+AG-000384,2026-10-01,11,jue,C0034,Florencio Varela,3x Garrafa plástica 10 kg + carga | 1x Carga GLP 45 kg,4,750000,Efectivo,Entregado,49
+AG-000385,2026-10-01,14,jue,C0295,La Plata,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,77
+AG-000386,2026-10-02,10,vie,C0296,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,95
+AG-000387,2026-10-02,18,vie,C0297,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,127
+AG-000388,2026-10-02,11,vie,C0298,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,71
+AG-000389,2026-10-02,20,vie,C0299,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,122
+AG-000390,2026-10-02,17,vie,C0300,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,53
+AG-000391,2026-10-02,20,vie,C0301,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,73
+AG-000392,2026-10-02,11,vie,C0302,Quilmes,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,75
+AG-000393,2026-10-03,18,sáb,C0303,Quilmes,3x Carga GLP 45 kg,3,342000,Efectivo,Entregado,112
+AG-000394,2026-10-03,19,sáb,C0304,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,96
+AG-000395,2026-10-03,19,sáb,C0305,La Plata,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,100
+AG-000396,2026-10-03,11,sáb,C0306,Quilmes,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,51
+AG-000397,2026-10-03,21,sáb,C0251,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,159
+AG-000398,2026-10-03,14,sáb,C0091,La Plata,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,92
+AG-000399,2026-10-03,17,sáb,C0307,Berazategui,1x Carga GLP 45 kg | 2x Carga GLP 10 kg,3,178000,Mercado Pago,Entregado,54
+AG-000400,2026-10-03,18,sáb,C0308,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,128
+AG-000401,2026-10-03,19,sáb,C0309,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 45 kg,2,146000,Efectivo,Entregado,93
+AG-000402,2026-10-03,13,sáb,C0310,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,119
+AG-000403,2026-10-03,19,sáb,C0311,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,2,244000,Efectivo,Entregado,145
+AG-000404,2026-10-03,11,sáb,C0312,Florencio Varela,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,2,244000,Efectivo,Entregado,95
+AG-000405,2026-10-03,11,sáb,C0313,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,85
+AG-000406,2026-10-04,16,dom,C0305,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,87
+AG-000407,2026-10-04,13,dom,C0274,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,92
+AG-000408,2026-10-04,9,dom,C0174,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,72
+AG-000409,2026-10-04,14,dom,C0314,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Cancelado,
+AG-000410,2026-10-04,20,dom,C0315,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 45 kg,2,146000,Efectivo,Entregado,141
+AG-000411,2026-10-04,9,dom,C0316,Quilmes,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,127
+AG-000412,2026-10-04,11,dom,C0317,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,99
+AG-000413,2026-10-04,11,dom,C0025,Florencio Varela,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,81
+AG-000414,2026-10-04,20,dom,C0318,Berazategui,1x Tubo 45 kg + carga | 1x Garrafa chapa 10 kg (solo envase),2,574000,Mercado Pago,Entregado,132
+AG-000415,2026-10-04,20,dom,C0319,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,138
+AG-000416,2026-10-04,9,dom,C0320,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,99
+AG-000417,2026-10-04,11,dom,C0321,Florencio Varela,3x Garrafa plástica 10 kg (solo envase) | 1x Garrafa plástica 10 kg + carga,4,752000,Efectivo,Entregado,51
+AG-000418,2026-10-04,11,dom,C0011,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,73
+AG-000419,2026-10-04,11,dom,C0322,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,105
+AG-000420,2026-10-05,9,lun,C0007,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,89
+AG-000421,2026-10-05,12,lun,C0323,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,151
+AG-000422,2026-10-05,20,lun,C0205,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,174
+AG-000423,2026-10-05,13,lun,C0324,Berazategui,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Cancelado,
+AG-000424,2026-10-05,13,lun,C0216,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,142
+AG-000425,2026-10-05,18,lun,C0325,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,140
+AG-000426,2026-10-06,11,mar,C0312,Florencio Varela,1x Carga GLP 10 kg | 3x Carga GLP 45 kg,4,374000,Efectivo,Entregado,133
+AG-000427,2026-10-06,19,mar,C0326,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,111
+AG-000428,2026-10-06,19,mar,C0173,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,123
+AG-000429,2026-10-06,8,mar,C0327,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,48
+AG-000430,2026-10-06,11,mar,C0328,Berazategui,2x Carga GLP 10 kg | 2x Carga GLP 10 kg,4,128000,Efectivo,Entregado,86
+AG-000431,2026-10-06,21,mar,C0022,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,75
+AG-000432,2026-10-06,11,mar,C0319,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,63
+AG-000433,2026-10-06,18,mar,C0329,Berazategui,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,139
+AG-000434,2026-10-06,17,mar,C0330,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,105
+AG-000435,2026-10-06,14,mar,C0174,Berazategui,2x Carga GLP 10 kg | 2x Carga GLP 10 kg,4,128000,Efectivo,Entregado,105
+AG-000436,2026-10-06,20,mar,C0281,La Plata,3x Garrafa plástica 10 kg + carga,3,636000,Mercado Pago,Entregado,159
+AG-000437,2026-10-06,19,mar,C0013,Quilmes,1x Carga GLP 10 kg | 1x Garrafa plástica 10 kg (solo envase),2,212000,Efectivo,Cancelado,
+AG-000438,2026-10-06,18,mar,C0146,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,133
+AG-000439,2026-10-06,15,mar,C0331,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,91
+AG-000440,2026-10-07,16,mié,C0332,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,86
+AG-000441,2026-10-07,18,mié,C0333,Berazategui,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,95
+AG-000442,2026-10-07,18,mié,C0334,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,78
+AG-000443,2026-10-07,10,mié,C0335,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,86
+AG-000444,2026-10-08,21,jue,C0336,Florencio Varela,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,141
+AG-000445,2026-10-08,12,jue,C0337,Berazategui,3x Carga GLP 45 kg | 3x Carga GLP 10 kg,6,438000,Mercado Pago,Entregado,85
+AG-000446,2026-10-08,17,jue,C0338,Florencio Varela,1x Garrafa plástica 10 kg (solo envase) | 1x Carga GLP 10 kg,2,212000,Efectivo,Entregado,67
+AG-000447,2026-10-08,14,jue,C0339,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Efectivo,Entregado,124
+AG-000448,2026-10-08,13,jue,C0340,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,123
+AG-000449,2026-10-08,16,jue,C0285,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,65
+AG-000450,2026-10-08,11,jue,C0247,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,96
+AG-000451,2026-10-08,9,jue,C0334,La Plata,1x Garrafa chapa 10 kg + carga | 1x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,110
+AG-000452,2026-10-08,19,jue,C0341,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,113
+AG-000453,2026-10-08,19,jue,C0258,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,141
+AG-000454,2026-10-08,19,jue,C0266,La Plata,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,103
+AG-000455,2026-10-09,17,vie,C0146,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,116
+AG-000456,2026-10-09,18,vie,C0342,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,168
+AG-000457,2026-10-09,9,vie,C0343,Berazategui,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,77
+AG-000458,2026-10-09,10,vie,C0201,Florencio Varela,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,63
+AG-000459,2026-10-09,19,vie,C0344,Florencio Varela,1x Carga GLP 10 kg | 2x Carga GLP 45 kg,3,260000,Efectivo,Entregado,125
+AG-000460,2026-10-09,13,vie,C0345,Berazategui,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,152
+AG-000461,2026-10-09,13,vie,C0261,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,67
+AG-000462,2026-10-09,11,vie,C0346,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,95
+AG-000463,2026-10-09,19,vie,C0041,Florencio Varela,1x Carga GLP 45 kg | 1x Tubo 45 kg + carga,2,596000,Efectivo,Entregado,100
+AG-000464,2026-10-09,11,vie,C0347,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Cancelado,
+AG-000465,2026-10-09,20,vie,C0326,Quilmes,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg (solo envase),2,124000,Efectivo,Entregado,73
+AG-000466,2026-10-10,10,sáb,C0348,Berazategui,2x Carga GLP 45 kg | 2x Carga GLP 10 kg,4,292000,Mercado Pago,Entregado,95
+AG-000467,2026-10-10,18,sáb,C0216,Florencio Varela,1x Garrafa chapa 10 kg + carga | 2x Carga GLP 10 kg,3,188000,Mercado Pago,Entregado,127
+AG-000468,2026-10-10,11,sáb,C0242,Hudson,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Mercado Pago,Entregado,68
+AG-000469,2026-10-10,12,sáb,C0349,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 45 kg,2,146000,Efectivo,Entregado,79
+AG-000470,2026-10-10,13,sáb,C0350,Florencio Varela,1x Tubo 45 kg + carga,1,482000,Mercado Pago,Entregado,72
+AG-000471,2026-10-10,14,sáb,C0351,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,79
+AG-000472,2026-10-10,19,sáb,C0352,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,87
+AG-000473,2026-10-10,19,sáb,C0079,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,49
+AG-000474,2026-10-10,9,sáb,C0353,Florencio Varela,1x Garrafa chapa 10 kg + carga | 2x Carga GLP 10 kg,3,188000,Efectivo,Entregado,74
+AG-000475,2026-10-10,17,sáb,C0354,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,25
+AG-000476,2026-10-10,17,sáb,C0137,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,118
+AG-000477,2026-10-10,18,sáb,C0346,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,157
+AG-000478,2026-10-10,17,sáb,C0086,Quilmes,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,125
+AG-000479,2026-10-10,19,sáb,C0355,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,132
+AG-000480,2026-10-10,9,sáb,C0164,Quilmes,2x Tubo 45 kg + carga | 2x Carga GLP 10 kg,4,1028000,Efectivo,Entregado,74
+AG-000481,2026-10-10,12,sáb,C0182,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,119
+AG-000482,2026-10-10,18,sáb,C0356,Florencio Varela,1x Tubo 45 kg + carga,1,482000,Mercado Pago,Entregado,103
+AG-000483,2026-10-11,16,dom,C0002,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Cancelado,
+AG-000484,2026-10-11,10,dom,C0357,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,104
+AG-000485,2026-10-11,17,dom,C0358,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,133
+AG-000486,2026-10-11,16,dom,C0359,Berazategui,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,125
+AG-000487,2026-10-11,21,dom,C0360,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,119
+AG-000488,2026-10-11,12,dom,C0361,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,84
+AG-000489,2026-10-11,18,dom,C0362,Florencio Varela,3x Garrafa plástica 10 kg + carga | 1x Garrafa plástica 10 kg (solo envase),4,816000,Efectivo,Entregado,127
+AG-000490,2026-10-11,14,dom,C0239,Quilmes,2x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,3,280000,Mercado Pago,Entregado,73
+AG-000491,2026-10-11,13,dom,C0101,Berazategui,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,115
+AG-000492,2026-10-11,18,dom,C0363,Berazategui,2x Tubo 45 kg + carga,2,964000,Mercado Pago,Entregado,76
+AG-000493,2026-10-11,15,dom,C0364,Florencio Varela,1x Carga GLP 10 kg | 2x Garrafa plástica 10 kg + carga,3,456000,Efectivo,Entregado,66
+AG-000494,2026-10-11,10,dom,C0365,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,88
+AG-000495,2026-10-11,9,dom,C0366,Berazategui,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,100
+AG-000496,2026-10-12,11,lun,C0140,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,41
+AG-000497,2026-10-12,11,lun,C0124,Quilmes,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,120
+AG-000498,2026-10-12,19,lun,C0095,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,132
+AG-000499,2026-10-12,21,lun,C0367,Hudson,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,84
+AG-000500,2026-10-12,8,lun,C0302,Hudson,1x Garrafa plástica 10 kg (solo envase) | 2x Carga GLP 10 kg,3,244000,Mercado Pago,Cancelado,
+AG-000501,2026-10-12,11,lun,C0368,Florencio Varela,2x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,3,456000,Efectivo,Entregado,102
+AG-000502,2026-10-12,19,lun,C0369,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,161
+AG-000503,2026-10-12,18,lun,C0370,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,128
+AG-000504,2026-10-12,9,lun,C0371,Berazategui,1x Garrafa plástica 10 kg + carga | 2x Carga GLP 10 kg,3,276000,Mercado Pago,Entregado,106
+AG-000505,2026-10-12,16,lun,C0141,Berazategui,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,65
+AG-000506,2026-10-12,11,lun,C0372,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,92
+AG-000507,2026-10-13,9,mar,C0172,La Plata,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,81
+AG-000508,2026-10-13,18,mar,C0373,Quilmes,1x Carga GLP 45 kg | 2x Garrafa chapa 10 kg + carga,3,362000,Mercado Pago,Entregado,112
+AG-000509,2026-10-13,9,mar,C0374,La Plata,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Efectivo,Entregado,101
+AG-000510,2026-10-13,10,mar,C0375,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,96
+AG-000511,2026-10-13,21,mar,C0376,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Mercado Pago,Entregado,116
+AG-000512,2026-10-13,18,mar,C0019,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,120
+AG-000513,2026-10-13,19,mar,C0377,Florencio Varela,3x Carga GLP 45 kg | 2x Garrafa plástica 10 kg + carga,5,766000,Efectivo,Entregado,122
+AG-000514,2026-10-13,8,mar,C0064,Berazategui,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,120
+AG-000515,2026-10-13,11,mar,C0378,Berazategui,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,124
+AG-000516,2026-10-13,17,mar,C0379,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,75
+AG-000517,2026-10-13,18,mar,C0380,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,129
+AG-000518,2026-10-13,18,mar,C0381,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,143
+AG-000519,2026-10-14,9,mié,C0382,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,85
+AG-000520,2026-10-14,20,mié,C0227,La Plata,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,117
+AG-000521,2026-10-14,17,mié,C0257,Hudson,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,120
+AG-000522,2026-10-14,17,mié,C0383,La Plata,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,117
+AG-000523,2026-10-14,18,mié,C0384,La Plata,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,105
+AG-000524,2026-10-14,17,mié,C0385,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,100
+AG-000525,2026-10-14,20,mié,C0386,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,123
+AG-000526,2026-10-14,17,mié,C0387,La Plata,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,113
+AG-000527,2026-10-15,13,jue,C0388,Hudson,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,75
+AG-000528,2026-10-15,18,jue,C0389,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,128
+AG-000529,2026-10-15,17,jue,C0060,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,76
+AG-000530,2026-10-15,14,jue,C0390,Hudson,2x Garrafa chapa 10 kg + carga | 2x Garrafa chapa 10 kg (solo envase),4,432000,Mercado Pago,Entregado,148
+AG-000531,2026-10-15,12,jue,C0391,Florencio Varela,3x Garrafa plástica 10 kg + carga | 1x Garrafa chapa 10 kg (solo envase),4,728000,Mercado Pago,Entregado,81
+AG-000532,2026-10-15,10,jue,C0392,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,85
+AG-000533,2026-10-15,20,jue,C0393,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,134
+AG-000534,2026-10-15,20,jue,C0394,La Plata,2x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,3,456000,Mercado Pago,Entregado,142
+AG-000535,2026-10-15,14,jue,C0249,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,99
+AG-000536,2026-10-15,13,jue,C0395,Hudson,2x Garrafa plástica 10 kg + carga | 2x Garrafa chapa 10 kg + carga,4,672000,Efectivo,Entregado,112
+AG-000537,2026-10-15,17,jue,C0256,Hudson,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,91
+AG-000538,2026-10-15,16,jue,C0297,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,150
+AG-000539,2026-10-15,21,jue,C0396,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,120
+AG-000540,2026-10-15,20,jue,C0056,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,202
+AG-000541,2026-10-15,10,jue,C0397,Florencio Varela,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Cancelado,
+AG-000542,2026-10-16,14,vie,C0398,Quilmes,2x Carga GLP 10 kg | 1x Carga GLP 45 kg,3,178000,Mercado Pago,Entregado,147
+AG-000543,2026-10-16,12,vie,C0399,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,131
+AG-000544,2026-10-16,9,vie,C0400,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Mercado Pago,Entregado,132
+AG-000545,2026-10-16,14,vie,C0332,Berazategui,3x Garrafa plástica 10 kg + carga,3,636000,Mercado Pago,Entregado,92
+AG-000546,2026-10-16,14,vie,C0401,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,85
+AG-000547,2026-10-16,19,vie,C0402,Quilmes,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,96
+AG-000548,2026-10-16,11,vie,C0329,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,2,244000,Efectivo,Entregado,119
+AG-000549,2026-10-16,15,vie,C0403,Hudson,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,166
+AG-000550,2026-10-17,12,sáb,C0401,Florencio Varela,1x Tubo 45 kg + carga | 1x Garrafa chapa 10 kg + carga,2,606000,Efectivo,Entregado,135
+AG-000551,2026-10-17,13,sáb,C0404,Florencio Varela,2x Garrafa plástica 10 kg (solo envase),2,360000,Efectivo,Entregado,60
+AG-000552,2026-10-17,9,sáb,C0330,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,128
+AG-000553,2026-10-17,18,sáb,C0076,Quilmes,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,128
+AG-000554,2026-10-17,10,sáb,C0405,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,104
+AG-000555,2026-10-17,10,sáb,C0406,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,85
+AG-000556,2026-10-17,9,sáb,C0086,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,127
+AG-000557,2026-10-17,10,sáb,C0339,Berazategui,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,100
+AG-000558,2026-10-17,16,sáb,C0240,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,77
+AG-000559,2026-10-17,20,sáb,C0140,La Plata,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,124
+AG-000560,2026-10-17,14,sáb,C0407,Hudson,1x Carga GLP 45 kg,1,114000,Mercado Pago,Cancelado,
+AG-000561,2026-10-17,14,sáb,C0408,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,113
+AG-000562,2026-10-17,9,sáb,C0282,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,119
+AG-000563,2026-10-18,15,dom,C0308,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,127
+AG-000564,2026-10-18,10,dom,C0406,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,95
+AG-000565,2026-10-18,16,dom,C0136,Florencio Varela,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,66
+AG-000566,2026-10-18,15,dom,C0374,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,125
+AG-000567,2026-10-18,11,dom,C0409,Hudson,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,108
+AG-000568,2026-10-18,18,dom,C0410,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,96
+AG-000569,2026-10-18,9,dom,C0411,La Plata,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,88
+AG-000570,2026-10-18,12,dom,C0412,Florencio Varela,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,157
+AG-000571,2026-10-18,19,dom,C0206,Hudson,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,116
+AG-000572,2026-10-18,18,dom,C0175,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,132
+AG-000573,2026-10-18,16,dom,C0413,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,79
+AG-000574,2026-10-18,18,dom,C0414,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,135
+AG-000575,2026-10-18,10,dom,C0061,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,131
+AG-000576,2026-10-18,16,dom,C0224,Quilmes,2x Garrafa chapa 10 kg (solo envase) | 1x Carga GLP 10 kg,3,216000,Efectivo,Entregado,111
+AG-000577,2026-10-19,18,lun,C0415,Florencio Varela,2x Garrafa chapa 10 kg (solo envase),2,184000,Efectivo,Entregado,177
+AG-000578,2026-10-19,9,lun,C0416,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,120
+AG-000579,2026-10-19,10,lun,C0417,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,133
+AG-000580,2026-10-19,18,lun,C0418,Berazategui,2x Tubo 45 kg + carga,2,964000,Efectivo,Entregado,158
+AG-000581,2026-10-19,20,lun,C0419,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,98
+AG-000582,2026-10-19,19,lun,C0420,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,112
+AG-000583,2026-10-19,10,lun,C0270,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,71
+AG-000584,2026-10-19,9,lun,C0421,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Efectivo,Entregado,122
+AG-000585,2026-10-19,9,lun,C0422,La Plata,2x Carga GLP 10 kg | 1x Carga GLP 45 kg,3,178000,Efectivo,Entregado,115
+AG-000586,2026-10-20,11,mar,C0423,Quilmes,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,71
+AG-000587,2026-10-20,9,mar,C0126,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,91
+AG-000588,2026-10-20,19,mar,C0389,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,94
+AG-000589,2026-10-20,19,mar,C0424,Berazategui,1x Tubo 45 kg + carga | 1x Garrafa chapa 10 kg + carga,2,606000,Efectivo,Cancelado,
+AG-000590,2026-10-20,17,mar,C0425,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,68
+AG-000591,2026-10-20,10,mar,C0426,Florencio Varela,1x Carga GLP 10 kg | 1x Carga GLP 45 kg,2,146000,Efectivo,Entregado,108
+AG-000592,2026-10-20,17,mar,C0427,Quilmes,1x Carga GLP 10 kg | 2x Garrafa plástica 10 kg (solo envase),3,392000,Mercado Pago,Entregado,119
+AG-000593,2026-10-20,17,mar,C0428,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,133
+AG-000594,2026-10-20,15,mar,C0429,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,95
+AG-000595,2026-10-20,16,mar,C0430,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,75
+AG-000596,2026-10-21,16,mié,C0431,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,115
+AG-000597,2026-10-21,19,mié,C0087,Quilmes,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,145
+AG-000598,2026-10-21,9,mié,C0432,Quilmes,2x Carga GLP 45 kg | 2x Garrafa chapa 10 kg (solo envase),4,412000,Efectivo,Entregado,101
+AG-000599,2026-10-21,18,mié,C0433,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,109
+AG-000600,2026-10-21,10,mié,C0434,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,88
+AG-000601,2026-10-21,18,mié,C0349,Hudson,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,127
+AG-000602,2026-10-21,13,mié,C0435,Hudson,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,99
+AG-000603,2026-10-21,11,mié,C0277,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,92
+AG-000604,2026-10-21,10,mié,C0436,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,129
+AG-000605,2026-10-22,17,jue,C0437,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Efectivo,Entregado,90
+AG-000606,2026-10-22,17,jue,C0438,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,117
+AG-000607,2026-10-22,20,jue,C0439,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,73
+AG-000608,2026-10-22,10,jue,C0427,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,147
+AG-000609,2026-10-22,9,jue,C0440,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,77
+AG-000610,2026-10-22,12,jue,C0441,La Plata,3x Tubo 45 kg + carga,3,1446000,Efectivo,Entregado,71
+AG-000611,2026-10-22,10,jue,C0442,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Cancelado,
+AG-000612,2026-10-22,15,jue,C0016,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,131
+AG-000613,2026-10-22,14,jue,C0284,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,42
+AG-000614,2026-10-22,10,jue,C0443,Berazategui,1x Carga GLP 45 kg | 1x Garrafa plástica 10 kg + carga,2,326000,Mercado Pago,Entregado,71
+AG-000615,2026-10-22,20,jue,C0370,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,149
+AG-000616,2026-10-23,19,vie,C0444,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,150
+AG-000617,2026-10-23,20,vie,C0089,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,112
+AG-000618,2026-10-23,9,vie,C0369,Florencio Varela,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Cancelado,
+AG-000619,2026-10-23,12,vie,C0445,Berazategui,1x Garrafa chapa 10 kg (solo envase) | 2x Garrafa chapa 10 kg + carga,3,340000,Mercado Pago,Entregado,74
+AG-000620,2026-10-23,18,vie,C0446,La Plata,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,132
+AG-000621,2026-10-23,20,vie,C0447,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,96
+AG-000622,2026-10-23,15,vie,C0221,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,81
+AG-000623,2026-10-23,11,vie,C0384,Berazategui,2x Carga GLP 45 kg | 2x Carga GLP 45 kg,4,456000,Efectivo,Entregado,83
+AG-000624,2026-10-23,21,vie,C0206,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,76
+AG-000625,2026-10-23,20,vie,C0448,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,109
+AG-000626,2026-10-23,14,vie,C0449,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,56
+AG-000627,2026-10-23,15,vie,C0450,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,119
+AG-000628,2026-10-24,20,sáb,C0451,Florencio Varela,1x Garrafa plástica 10 kg + carga | 2x Carga GLP 10 kg,3,276000,Mercado Pago,Entregado,114
+AG-000629,2026-10-24,14,sáb,C0452,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,127
+AG-000630,2026-10-24,21,sáb,C0432,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,127
+AG-000631,2026-10-24,12,sáb,C0453,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Cancelado,
+AG-000632,2026-10-24,17,sáb,C0454,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,55
+AG-000633,2026-10-24,8,sáb,C0131,La Plata,1x Tubo 45 kg + carga,1,482000,Mercado Pago,Entregado,97
+AG-000634,2026-10-24,13,sáb,C0455,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Mercado Pago,Entregado,74
+AG-000635,2026-10-24,18,sáb,C0208,Berazategui,3x Garrafa plástica 10 kg + carga,3,636000,Mercado Pago,Entregado,124
+AG-000636,2026-10-24,18,sáb,C0447,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,159
+AG-000637,2026-10-24,10,sáb,C0242,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,103
+AG-000638,2026-10-24,18,sáb,C0456,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Cancelado,
+AG-000639,2026-10-25,17,dom,C0457,Quilmes,2x Garrafa chapa 10 kg (solo envase),2,184000,Mercado Pago,Entregado,26
+AG-000640,2026-10-25,17,dom,C0303,Berazategui,2x Garrafa plástica 10 kg + carga | 1x Garrafa plástica 10 kg + carga,3,636000,Mercado Pago,Entregado,76
+AG-000641,2026-10-25,11,dom,C0049,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,134
+AG-000642,2026-10-25,19,dom,C0296,Berazategui,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,108
+AG-000643,2026-10-25,11,dom,C0458,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,89
+AG-000644,2026-10-25,17,dom,C0459,Florencio Varela,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Mercado Pago,Cancelado,
+AG-000645,2026-10-25,10,dom,C0460,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,69
+AG-000646,2026-10-25,13,dom,C0182,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,62
+AG-000647,2026-10-25,10,dom,C0345,Florencio Varela,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,44
+AG-000648,2026-10-25,14,dom,C0337,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,78
+AG-000649,2026-10-25,13,dom,C0432,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,112
+AG-000650,2026-10-25,11,dom,C0222,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,41
+AG-000651,2026-10-25,10,dom,C0239,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,76
+AG-000652,2026-10-26,14,lun,C0153,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,97
+AG-000653,2026-10-26,21,lun,C0391,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,134
+AG-000654,2026-10-26,13,lun,C0461,Florencio Varela,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 45 kg,2,326000,Efectivo,Entregado,112
+AG-000655,2026-10-26,20,lun,C0462,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,115
+AG-000656,2026-10-26,13,lun,C0463,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,130
+AG-000657,2026-10-26,10,lun,C0464,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,85
+AG-000658,2026-10-26,10,lun,C0420,Quilmes,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,119
+AG-000659,2026-10-26,19,lun,C0229,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,122
+AG-000660,2026-10-26,15,lun,C0465,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,125
+AG-000661,2026-10-26,17,lun,C0466,Berazategui,1x Garrafa chapa 10 kg (solo envase) | 1x Garrafa chapa 10 kg + carga,2,216000,Mercado Pago,Entregado,132
+AG-000662,2026-10-26,18,lun,C0467,Quilmes,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,178
+AG-000663,2026-10-26,8,lun,C0468,Quilmes,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,167
+AG-000664,2026-10-26,9,lun,C0469,Berazategui,3x Garrafa plástica 10 kg + carga,3,636000,Mercado Pago,Entregado,64
+AG-000665,2026-10-27,17,mar,C0470,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,77
+AG-000666,2026-10-27,17,mar,C0471,Berazategui,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Mercado Pago,Entregado,59
+AG-000667,2026-10-27,10,mar,C0472,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,98
+AG-000668,2026-10-27,14,mar,C0385,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,58
+AG-000669,2026-10-27,11,mar,C0473,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,122
+AG-000670,2026-10-27,17,mar,C0474,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,54
+AG-000671,2026-10-27,9,mar,C0381,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Efectivo,Entregado,61
+AG-000672,2026-10-27,19,mar,C0475,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,146
+AG-000673,2026-10-27,9,mar,C0310,La Plata,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,70
+AG-000674,2026-10-27,18,mar,C0362,La Plata,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,115
+AG-000675,2026-10-27,8,mar,C0476,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,95
+AG-000676,2026-10-27,13,mar,C0477,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,93
+AG-000677,2026-10-28,20,mié,C0120,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,136
+AG-000678,2026-10-28,15,mié,C0353,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Cancelado,
+AG-000679,2026-10-28,11,mié,C0478,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,92
+AG-000680,2026-10-28,15,mié,C0479,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,122
+AG-000681,2026-10-28,12,mié,C0169,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,107
+AG-000682,2026-10-28,9,mié,C0006,Hudson,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,125
+AG-000683,2026-10-28,15,mié,C0112,Berazategui,3x Garrafa chapa 10 kg + carga,3,372000,Mercado Pago,Entregado,125
+AG-000684,2026-10-28,19,mié,C0480,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,96
+AG-000685,2026-10-28,13,mié,C0467,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,84
+AG-000686,2026-10-28,18,mié,C0240,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,91
+AG-000687,2026-10-28,11,mié,C0481,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,119
+AG-000688,2026-10-28,20,mié,C0482,Quilmes,1x Garrafa chapa 10 kg + carga | 2x Carga GLP 10 kg,3,188000,Efectivo,Entregado,112
+AG-000689,2026-10-28,19,mié,C0291,La Plata,1x Garrafa plástica 10 kg (solo envase) | 1x Carga GLP 10 kg,2,212000,Mercado Pago,Entregado,112
+AG-000690,2026-10-29,11,jue,C0101,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Cancelado,
+AG-000691,2026-10-29,16,jue,C0483,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,67
+AG-000692,2026-10-29,18,jue,C0226,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,93
+AG-000693,2026-10-29,20,jue,C0484,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Garrafa plástica 10 kg (solo envase),2,392000,Efectivo,Entregado,156
+AG-000694,2026-10-29,16,jue,C0440,Berazategui,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,123
+AG-000695,2026-10-29,11,jue,C0485,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,141
+AG-000696,2026-10-29,20,jue,C0486,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,80
+AG-000697,2026-10-29,19,jue,C0487,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,89
+AG-000698,2026-10-29,12,jue,C0412,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,112
+AG-000699,2026-10-30,9,vie,C0488,Florencio Varela,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,2,156000,Mercado Pago,Entregado,76
+AG-000700,2026-10-30,20,vie,C0489,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,69
+AG-000701,2026-10-30,13,vie,C0368,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,118
+AG-000702,2026-10-30,9,vie,C0381,Quilmes,1x Carga GLP 10 kg | 3x Carga GLP 10 kg,4,128000,Mercado Pago,Entregado,137
+AG-000703,2026-10-30,13,vie,C0243,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,98
+AG-000704,2026-10-30,20,vie,C0490,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,97
+AG-000705,2026-10-30,13,vie,C0491,Quilmes,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,92
+AG-000706,2026-10-30,17,vie,C0245,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,44
+AG-000707,2026-10-30,18,vie,C0464,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,149
+AG-000708,2026-10-30,9,vie,C0492,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,108
+AG-000709,2026-10-30,16,vie,C0493,Berazategui,1x Carga GLP 10 kg | 2x Garrafa chapa 10 kg + carga,3,280000,Efectivo,Entregado,112
+AG-000710,2026-10-31,20,sáb,C0494,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,150
+AG-000711,2026-10-31,14,sáb,C0309,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,103
+AG-000712,2026-10-31,13,sáb,C0495,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,116
+AG-000713,2026-10-31,10,sáb,C0496,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,121
+AG-000714,2026-10-31,16,sáb,C0497,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,112
+AG-000715,2026-10-31,11,sáb,C0498,Berazategui,1x Garrafa plástica 10 kg (solo envase) | 1x Carga GLP 10 kg,2,212000,Mercado Pago,Entregado,82
+AG-000716,2026-10-31,21,sáb,C0499,La Plata,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,123
+AG-000717,2026-10-31,17,sáb,C0500,La Plata,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,153
+AG-000718,2026-10-31,13,sáb,C0499,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Cancelado,
+AG-000719,2026-10-31,19,sáb,C0409,Hudson,1x Carga GLP 10 kg | 1x Carga GLP 45 kg,2,146000,Mercado Pago,Entregado,113
+AG-000720,2026-10-31,17,sáb,C0225,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,105
+AG-000721,2026-10-31,11,sáb,C0318,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,156
+AG-000722,2026-10-31,19,sáb,C0352,Florencio Varela,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,60
+AG-000723,2026-11-01,10,dom,C0376,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Cancelado,
+AG-000724,2026-11-01,17,dom,C0176,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,25
+AG-000725,2026-11-01,14,dom,C0501,Quilmes,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,110
+AG-000726,2026-11-01,11,dom,C0278,Berazategui,1x Tubo 45 kg + carga,1,482000,Mercado Pago,Entregado,123
+AG-000727,2026-11-01,11,dom,C0502,Berazategui,1x Carga GLP 45 kg | 1x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,97
+AG-000728,2026-11-01,11,dom,C0503,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,129
+AG-000729,2026-11-01,11,dom,C0504,Berazategui,3x Carga GLP 45 kg,3,342000,Mercado Pago,Entregado,90
+AG-000730,2026-11-01,11,dom,C0321,Florencio Varela,2x Garrafa plástica 10 kg + carga,2,424000,Mercado Pago,Entregado,58
+AG-000731,2026-11-01,17,dom,C0505,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,104
+AG-000732,2026-11-01,9,dom,C0201,Berazategui,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Efectivo,Entregado,25
+AG-000733,2026-11-01,10,dom,C0350,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,117
+AG-000734,2026-11-01,11,dom,C0506,La Plata,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,108
+AG-000735,2026-11-01,19,dom,C0507,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,126
+AG-000736,2026-11-01,20,dom,C0297,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,126
+AG-000737,2026-11-01,17,dom,C0508,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,100
+AG-000738,2026-11-01,18,dom,C0509,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,160
+AG-000739,2026-11-02,10,lun,C0292,Quilmes,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,142
+AG-000740,2026-11-02,18,lun,C0140,Quilmes,2x Tubo 45 kg + carga,2,964000,Efectivo,Entregado,36
+AG-000741,2026-11-02,16,lun,C0510,Hudson,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,123
+AG-000742,2026-11-02,13,lun,C0345,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,149
+AG-000743,2026-11-02,16,lun,C0511,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,120
+AG-000744,2026-11-02,19,lun,C0512,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,114
+AG-000745,2026-11-03,15,mar,C0059,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,124
+AG-000746,2026-11-03,18,mar,C0474,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,111
+AG-000747,2026-11-03,18,mar,C0513,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,108
+AG-000748,2026-11-03,15,mar,C0514,Florencio Varela,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,76
+AG-000749,2026-11-03,9,mar,C0290,Quilmes,3x Carga GLP 45 kg | 3x Carga GLP 10 kg,6,438000,Mercado Pago,Entregado,129
+AG-000750,2026-11-03,18,mar,C0515,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,148
+AG-000751,2026-11-03,12,mar,C0516,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,83
+AG-000752,2026-11-03,18,mar,C0517,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,149
+AG-000753,2026-11-04,11,mié,C0018,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,51
+AG-000754,2026-11-04,19,mié,C0518,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,105
+AG-000755,2026-11-04,10,mié,C0292,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,107
+AG-000756,2026-11-04,18,mié,C0519,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,153
+AG-000757,2026-11-04,16,mié,C0174,Quilmes,3x Tubo 45 kg + carga,3,1446000,Efectivo,Entregado,82
+AG-000758,2026-11-04,18,mié,C0520,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,137
+AG-000759,2026-11-04,11,mié,C0521,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,40
+AG-000760,2026-11-04,20,mié,C0338,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,123
+AG-000761,2026-11-04,15,mié,C0320,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,26
+AG-000762,2026-11-04,13,mié,C0522,Florencio Varela,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Efectivo,Entregado,63
+AG-000763,2026-11-05,10,jue,C0369,Berazategui,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,75
+AG-000764,2026-11-05,12,jue,C0447,Quilmes,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,67
+AG-000765,2026-11-05,17,jue,C0109,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,79
+AG-000766,2026-11-05,19,jue,C0523,Berazategui,2x Tubo 45 kg + carga,2,964000,Efectivo,Entregado,90
+AG-000767,2026-11-05,18,jue,C0257,Berazategui,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,104
+AG-000768,2026-11-05,19,jue,C0524,Berazategui,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,106
+AG-000769,2026-11-05,11,jue,C0355,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,50
+AG-000770,2026-11-05,19,jue,C0053,Florencio Varela,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,133
+AG-000771,2026-11-06,9,vie,C0078,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,115
+AG-000772,2026-11-06,12,vie,C0229,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,96
+AG-000773,2026-11-06,11,vie,C0276,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,148
+AG-000774,2026-11-06,14,vie,C0021,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,108
+AG-000775,2026-11-06,18,vie,C0525,Berazategui,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,115
+AG-000776,2026-11-06,17,vie,C0526,Hudson,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,113
+AG-000777,2026-11-06,19,vie,C0527,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Cancelado,
+AG-000778,2026-11-06,15,vie,C0528,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,53
+AG-000779,2026-11-06,12,vie,C0407,Quilmes,1x Carga GLP 10 kg | 1x Garrafa plástica 10 kg (solo envase),2,212000,Mercado Pago,Entregado,150
+AG-000780,2026-11-06,11,vie,C0529,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,107
+AG-000781,2026-11-06,18,vie,C0530,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,72
+AG-000782,2026-11-06,18,vie,C0234,Florencio Varela,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,138
+AG-000783,2026-11-06,18,vie,C0231,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,113
+AG-000784,2026-11-07,11,sáb,C0481,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,126
+AG-000785,2026-11-07,9,sáb,C0369,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,89
+AG-000786,2026-11-07,20,sáb,C0030,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,122
+AG-000787,2026-11-07,9,sáb,C0531,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,127
+AG-000788,2026-11-07,14,sáb,C0331,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Cancelado,
+AG-000789,2026-11-07,20,sáb,C0148,Berazategui,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Efectivo,Entregado,65
+AG-000790,2026-11-07,14,sáb,C0097,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,78
+AG-000791,2026-11-07,14,sáb,C0251,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,55
+AG-000792,2026-11-07,17,sáb,C0532,Berazategui,2x Carga GLP 45 kg | 1x Carga GLP 45 kg,3,342000,Efectivo,Cancelado,
+AG-000793,2026-11-07,20,sáb,C0533,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,121
+AG-000794,2026-11-07,19,sáb,C0110,Hudson,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,137
+AG-000795,2026-11-08,18,dom,C0307,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,124
+AG-000796,2026-11-08,17,dom,C0424,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,57
+AG-000797,2026-11-08,12,dom,C0503,La Plata,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,95
+AG-000798,2026-11-08,17,dom,C0534,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,33
+AG-000799,2026-11-08,19,dom,C0535,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,142
+AG-000800,2026-11-08,13,dom,C0062,Berazategui,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Mercado Pago,Entregado,118
+AG-000801,2026-11-08,17,dom,C0528,Florencio Varela,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,93
+AG-000802,2026-11-08,15,dom,C0145,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,129
+AG-000803,2026-11-08,11,dom,C0536,La Plata,1x Carga GLP 10 kg | 3x Garrafa plástica 10 kg (solo envase),4,572000,Mercado Pago,Entregado,53
+AG-000804,2026-11-08,16,dom,C0416,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,103
+AG-000805,2026-11-08,9,dom,C0409,La Plata,1x Carga GLP 10 kg | 2x Garrafa plástica 10 kg + carga,3,456000,Mercado Pago,Entregado,76
+AG-000806,2026-11-08,14,dom,C0537,Hudson,2x Carga GLP 45 kg | 1x Carga GLP 10 kg,3,260000,Efectivo,Entregado,107
+AG-000807,2026-11-09,18,lun,C0206,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,133
+AG-000808,2026-11-09,13,lun,C0180,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,89
+AG-000809,2026-11-09,15,lun,C0538,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,111
+AG-000810,2026-11-09,17,lun,C0031,Berazategui,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,90
+AG-000811,2026-11-09,16,lun,C0339,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,110
+AG-000812,2026-11-09,14,lun,C0075,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,85
+AG-000813,2026-11-09,10,lun,C0539,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,132
+AG-000814,2026-11-09,17,lun,C0540,Quilmes,2x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,3,362000,Efectivo,Entregado,25
+AG-000815,2026-11-09,9,lun,C0424,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,66
+AG-000816,2026-11-09,17,lun,C0341,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,54
+AG-000817,2026-11-09,18,lun,C0541,Quilmes,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Efectivo,Cancelado,
+AG-000818,2026-11-09,16,lun,C0542,Quilmes,2x Garrafa chapa 10 kg + carga | 1x Garrafa chapa 10 kg (solo envase),3,340000,Mercado Pago,Entregado,186
+AG-000819,2026-11-09,10,lun,C0339,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,103
+AG-000820,2026-11-10,15,mar,C0543,Hudson,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Mercado Pago,Entregado,144
+AG-000821,2026-11-10,20,mar,C0428,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,115
+AG-000822,2026-11-10,18,mar,C0544,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,119
+AG-000823,2026-11-10,17,mar,C0545,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,98
+AG-000824,2026-11-10,18,mar,C0087,La Plata,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,156
+AG-000825,2026-11-10,21,mar,C0437,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,191
+AG-000826,2026-11-10,18,mar,C0546,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,144
+AG-000827,2026-11-10,12,mar,C0547,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 45 kg,2,326000,Efectivo,Entregado,91
+AG-000828,2026-11-10,16,mar,C0548,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,108
+AG-000829,2026-11-10,10,mar,C0112,Hudson,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,89
+AG-000830,2026-11-10,20,mar,C0236,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,128
+AG-000831,2026-11-10,12,mar,C0460,Florencio Varela,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,68
+AG-000832,2026-11-10,17,mar,C0010,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Carga GLP 45 kg,2,238000,Efectivo,Entregado,137
+AG-000833,2026-11-11,19,mié,C0080,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,120
+AG-000834,2026-11-11,16,mié,C0434,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,107
+AG-000835,2026-11-11,16,mié,C0312,Hudson,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,93
+AG-000836,2026-11-11,8,mié,C0549,Quilmes,2x Garrafa chapa 10 kg + carga | 3x Garrafa chapa 10 kg (solo envase),5,524000,Efectivo,Entregado,115
+AG-000837,2026-11-11,11,mié,C0550,La Plata,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,134
+AG-000838,2026-11-11,19,mié,C0551,Quilmes,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,62
+AG-000839,2026-11-11,14,mié,C0265,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,71
+AG-000840,2026-11-11,18,mié,C0428,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,83
+AG-000841,2026-11-11,19,mié,C0552,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,107
+AG-000842,2026-11-11,11,mié,C0553,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,109
+AG-000843,2026-11-12,19,jue,C0454,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,113
+AG-000844,2026-11-12,19,jue,C0554,Hudson,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,85
+AG-000845,2026-11-12,9,jue,C0555,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,89
+AG-000846,2026-11-12,19,jue,C0556,Berazategui,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Mercado Pago,Entregado,68
+AG-000847,2026-11-12,16,jue,C0011,Berazategui,2x Carga GLP 10 kg | 2x Garrafa chapa 10 kg + carga,4,312000,Efectivo,Entregado,32
+AG-000848,2026-11-12,11,jue,C0143,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,153
+AG-000849,2026-11-12,14,jue,C0517,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Garrafa chapa 10 kg + carga,2,336000,Mercado Pago,Entregado,37
+AG-000850,2026-11-12,10,jue,C0352,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,80
+AG-000851,2026-11-13,13,vie,C0557,Florencio Varela,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,51
+AG-000852,2026-11-13,11,vie,C0558,Quilmes,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,91
+AG-000853,2026-11-13,13,vie,C0461,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,114
+AG-000854,2026-11-13,15,vie,C0144,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,83
+AG-000855,2026-11-13,17,vie,C0559,Florencio Varela,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,39
+AG-000856,2026-11-13,19,vie,C0415,Hudson,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,185
+AG-000857,2026-11-13,8,vie,C0560,Berazategui,2x Tubo 45 kg + carga,2,964000,Mercado Pago,Entregado,91
+AG-000858,2026-11-13,16,vie,C0561,La Plata,2x Carga GLP 10 kg | 1x Carga GLP 10 kg,3,96000,Efectivo,Entregado,104
+AG-000859,2026-11-13,15,vie,C0333,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,129
+AG-000860,2026-11-13,16,vie,C0537,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,120
+AG-000861,2026-11-14,12,sáb,C0562,Quilmes,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,138
+AG-000862,2026-11-14,11,sáb,C0005,Quilmes,1x Garrafa plástica 10 kg (solo envase),1,180000,Efectivo,Entregado,73
+AG-000863,2026-11-14,11,sáb,C0563,Berazategui,1x Garrafa plástica 10 kg (solo envase),1,180000,Mercado Pago,Entregado,107
+AG-000864,2026-11-14,14,sáb,C0008,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,105
+AG-000865,2026-11-14,20,sáb,C0408,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,147
+AG-000866,2026-11-14,20,sáb,C0564,Berazategui,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,135
+AG-000867,2026-11-14,12,sáb,C0438,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,91
+AG-000868,2026-11-14,15,sáb,C0300,Berazategui,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,2,156000,Mercado Pago,Entregado,97
+AG-000869,2026-11-14,18,sáb,C0565,Hudson,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,96
+AG-000870,2026-11-15,19,dom,C0179,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,137
+AG-000871,2026-11-15,15,dom,C0122,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,87
+AG-000872,2026-11-15,11,dom,C0566,Florencio Varela,1x Garrafa plástica 10 kg (solo envase) | 2x Carga GLP 10 kg,3,244000,Mercado Pago,Entregado,116
+AG-000873,2026-11-15,10,dom,C0511,Quilmes,1x Carga GLP 10 kg | 3x Garrafa plástica 10 kg + carga,4,668000,Mercado Pago,Entregado,114
+AG-000874,2026-11-15,19,dom,C0104,Quilmes,3x Carga GLP 10 kg | 1x Garrafa plástica 10 kg (solo envase),4,276000,Efectivo,Entregado,101
+AG-000875,2026-11-15,18,dom,C0217,La Plata,3x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,4,220000,Mercado Pago,Entregado,121
+AG-000876,2026-11-15,17,dom,C0567,Hudson,1x Carga GLP 45 kg | 1x Carga GLP 10 kg,2,146000,Efectivo,Entregado,118
+AG-000877,2026-11-15,18,dom,C0179,La Plata,1x Carga GLP 45 kg | 1x Garrafa plástica 10 kg + carga,2,326000,Efectivo,Entregado,83
+AG-000878,2026-11-15,21,dom,C0568,Quilmes,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,87
+AG-000879,2026-11-15,20,dom,C0279,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,169
+AG-000880,2026-11-15,11,dom,C0569,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,122
+AG-000881,2026-11-15,12,dom,C0489,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,105
+AG-000882,2026-11-15,18,dom,C0441,Quilmes,1x Garrafa plástica 10 kg (solo envase),1,180000,Mercado Pago,Entregado,69
+AG-000883,2026-11-15,11,dom,C0570,Berazategui,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,71
+AG-000884,2026-11-15,18,dom,C0381,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,149
+AG-000885,2026-11-16,10,lun,C0131,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,104
+AG-000886,2026-11-16,11,lun,C0571,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,150
+AG-000887,2026-11-16,17,lun,C0305,Hudson,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,30
+AG-000888,2026-11-16,10,lun,C0424,Berazategui,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,67
+AG-000889,2026-11-16,17,lun,C0386,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,68
+AG-000890,2026-11-16,20,lun,C0449,Florencio Varela,1x Carga GLP 10 kg | 1x Garrafa chapa 10 kg + carga,2,156000,Mercado Pago,Entregado,77
+AG-000891,2026-11-16,16,lun,C0572,Berazategui,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Efectivo,Entregado,61
+AG-000892,2026-11-16,17,lun,C0550,Berazategui,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,132
+AG-000893,2026-11-16,17,lun,C0573,Quilmes,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,108
+AG-000894,2026-11-16,11,lun,C0525,Quilmes,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,155
+AG-000895,2026-11-17,18,mar,C0196,Quilmes,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,103
+AG-000896,2026-11-17,19,mar,C0574,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,91
+AG-000897,2026-11-17,11,mar,C0308,Berazategui,3x Garrafa plástica 10 kg + carga,3,636000,Mercado Pago,Entregado,115
+AG-000898,2026-11-17,13,mar,C0575,Quilmes,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,69
+AG-000899,2026-11-17,19,mar,C0353,Florencio Varela,2x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,3,456000,Mercado Pago,Cancelado,
+AG-000900,2026-11-17,9,mar,C0499,Berazategui,1x Garrafa plástica 10 kg (solo envase) | 1x Carga GLP 10 kg,2,212000,Efectivo,Entregado,88
+AG-000901,2026-11-17,16,mar,C0576,Berazategui,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,119
+AG-000902,2026-11-17,15,mar,C0577,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,73
+AG-000903,2026-11-18,15,mié,C0021,La Plata,2x Garrafa plástica 10 kg + carga | 2x Tubo 45 kg + carga,4,1388000,Mercado Pago,Entregado,91
+AG-000904,2026-11-18,11,mié,C0578,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,93
+AG-000905,2026-11-18,8,mié,C0200,Florencio Varela,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,133
+AG-000906,2026-11-18,21,mié,C0579,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,126
+AG-000907,2026-11-18,17,mié,C0157,Hudson,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,77
+AG-000908,2026-11-18,18,mié,C0121,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Cancelado,
+AG-000909,2026-11-18,9,mié,C0113,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,120
+AG-000910,2026-11-18,14,mié,C0580,Berazategui,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,134
+AG-000911,2026-11-19,13,jue,C0581,Quilmes,3x Carga GLP 10 kg,3,96000,Efectivo,Cancelado,
+AG-000912,2026-11-19,14,jue,C0582,Florencio Varela,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,98
+AG-000913,2026-11-19,20,jue,C0583,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,112
+AG-000914,2026-11-19,20,jue,C0584,Berazategui,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,134
+AG-000915,2026-11-19,18,jue,C0585,Quilmes,3x Carga GLP 45 kg,3,342000,Mercado Pago,Entregado,199
+AG-000916,2026-11-19,17,jue,C0210,Hudson,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,77
+AG-000917,2026-11-19,18,jue,C0570,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,144
+AG-000918,2026-11-19,8,jue,C0174,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,36
+AG-000919,2026-11-19,16,jue,C0586,Berazategui,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,115
+AG-000920,2026-11-19,16,jue,C0121,Florencio Varela,2x Garrafa plástica 10 kg (solo envase) | 2x Carga GLP 45 kg,4,588000,Efectivo,Entregado,116
+AG-000921,2026-11-20,9,vie,C0587,Berazategui,1x Carga GLP 10 kg | 2x Carga GLP 10 kg,3,96000,Efectivo,Entregado,149
+AG-000922,2026-11-20,20,vie,C0479,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,115
+AG-000923,2026-11-20,16,vie,C0198,La Plata,2x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,3,280000,Efectivo,Entregado,48
+AG-000924,2026-11-20,19,vie,C0173,Hudson,3x Carga GLP 10 kg | 1x Garrafa chapa 10 kg (solo envase),4,188000,Efectivo,Entregado,70
+AG-000925,2026-11-20,15,vie,C0588,La Plata,1x Garrafa chapa 10 kg (solo envase) | 3x Garrafa chapa 10 kg (solo envase),4,368000,Efectivo,Entregado,81
+AG-000926,2026-11-20,19,vie,C0589,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,146
+AG-000927,2026-11-20,18,vie,C0384,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,85
+AG-000928,2026-11-20,19,vie,C0590,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,72
+AG-000929,2026-11-20,11,vie,C0050,Florencio Varela,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,109
+AG-000930,2026-11-20,11,vie,C0591,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,64
+AG-000931,2026-11-21,12,sáb,C0592,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,112
+AG-000932,2026-11-21,10,sáb,C0156,Quilmes,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,90
+AG-000933,2026-11-21,14,sáb,C0593,Hudson,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,71
+AG-000934,2026-11-21,18,sáb,C0268,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Mercado Pago,Entregado,129
+AG-000935,2026-11-21,17,sáb,C0594,Florencio Varela,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,107
+AG-000936,2026-11-21,14,sáb,C0210,La Plata,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,25
+AG-000937,2026-11-21,15,sáb,C0595,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,97
+AG-000938,2026-11-21,19,sáb,C0596,Quilmes,2x Carga GLP 10 kg,2,64000,Mercado Pago,Cancelado,
+AG-000939,2026-11-21,8,sáb,C0597,Hudson,2x Carga GLP 45 kg,2,228000,Efectivo,Entregado,25
+AG-000940,2026-11-21,17,sáb,C0435,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,115
+AG-000941,2026-11-21,16,sáb,C0598,Florencio Varela,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,136
+AG-000942,2026-11-21,16,sáb,C0599,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,56
+AG-000943,2026-11-21,19,sáb,C0600,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,110
+AG-000944,2026-11-21,11,sáb,C0320,Quilmes,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,96
+AG-000945,2026-11-22,15,dom,C0601,Quilmes,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Cancelado,
+AG-000946,2026-11-22,19,dom,C0602,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,52
+AG-000947,2026-11-22,9,dom,C0189,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,122
+AG-000948,2026-11-22,11,dom,C0603,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,96
+AG-000949,2026-11-22,17,dom,C0604,Hudson,2x Garrafa plástica 10 kg + carga,2,424000,Efectivo,Entregado,70
+AG-000950,2026-11-22,12,dom,C0605,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,117
+AG-000951,2026-11-22,16,dom,C0303,La Plata,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,66
+AG-000952,2026-11-22,17,dom,C0061,Quilmes,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,76
+AG-000953,2026-11-22,13,dom,C0136,Florencio Varela,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,128
+AG-000954,2026-11-23,14,lun,C0083,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,122
+AG-000955,2026-11-23,10,lun,C0606,La Plata,1x Carga GLP 45 kg | 2x Garrafa chapa 10 kg (solo envase),3,298000,Efectivo,Entregado,131
+AG-000956,2026-11-23,16,lun,C0607,Berazategui,1x Garrafa chapa 10 kg + carga | 1x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,115
+AG-000957,2026-11-23,18,lun,C0608,Florencio Varela,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,71
+AG-000958,2026-11-23,21,lun,C0278,Quilmes,2x Garrafa plástica 10 kg + carga,2,424000,Mercado Pago,Entregado,132
+AG-000959,2026-11-23,19,lun,C0140,Berazategui,2x Garrafa chapa 10 kg + carga,2,248000,Efectivo,Entregado,91
+AG-000960,2026-11-23,17,lun,C0609,La Plata,1x Garrafa chapa 10 kg + carga,1,124000,Efectivo,Entregado,114
+AG-000961,2026-11-23,17,lun,C0320,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,94
+AG-000962,2026-11-24,20,mar,C0483,Berazategui,3x Carga GLP 10 kg,3,96000,Mercado Pago,Entregado,131
+AG-000963,2026-11-24,14,mar,C0610,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,118
+AG-000964,2026-11-24,21,mar,C0611,Quilmes,3x Garrafa chapa 10 kg + carga | 1x Carga GLP 10 kg,4,404000,Efectivo,Entregado,84
+AG-000965,2026-11-24,16,mar,C0403,Florencio Varela,2x Carga GLP 10 kg | 2x Carga GLP 45 kg,4,292000,Efectivo,Entregado,108
+AG-000966,2026-11-24,13,mar,C0612,Quilmes,1x Carga GLP 45 kg | 2x Garrafa chapa 10 kg + carga,3,362000,Efectivo,Entregado,108
+AG-000967,2026-11-24,12,mar,C0613,La Plata,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,100
+AG-000968,2026-11-24,16,mar,C0310,La Plata,3x Carga GLP 10 kg | 1x Carga GLP 10 kg,4,128000,Efectivo,Entregado,119
+AG-000969,2026-11-24,16,mar,C0401,Hudson,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,131
+AG-000970,2026-11-24,14,mar,C0585,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,130
+AG-000971,2026-11-24,19,mar,C0489,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,121
+AG-000972,2026-11-25,18,mié,C0377,Berazategui,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,141
+AG-000973,2026-11-25,11,mié,C0118,Florencio Varela,3x Carga GLP 45 kg,3,342000,Mercado Pago,Entregado,96
+AG-000974,2026-11-25,19,mié,C0063,La Plata,2x Carga GLP 10 kg,2,64000,Efectivo,Entregado,111
+AG-000975,2026-11-25,12,mié,C0614,La Plata,3x Carga GLP 10 kg,3,96000,Efectivo,Entregado,110
+AG-000976,2026-11-25,19,mié,C0124,Quilmes,1x Carga GLP 45 kg | 2x Tubo 45 kg + carga,3,1078000,Mercado Pago,Entregado,121
+AG-000977,2026-11-25,16,mié,C0020,Florencio Varela,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,83
+AG-000978,2026-11-26,9,jue,C0615,Florencio Varela,1x Garrafa plástica 10 kg + carga | 1x Tubo 45 kg + carga,2,694000,Efectivo,Entregado,125
+AG-000979,2026-11-26,17,jue,C0616,Florencio Varela,1x Garrafa chapa 10 kg (solo envase),1,92000,Efectivo,Entregado,109
+AG-000980,2026-11-26,12,jue,C0617,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,58
+AG-000981,2026-11-26,14,jue,C0075,La Plata,3x Garrafa plástica 10 kg + carga | 1x Garrafa plástica 10 kg + carga,4,848000,Mercado Pago,Entregado,73
+AG-000982,2026-11-27,17,vie,C0618,Quilmes,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,102
+AG-000983,2026-11-27,20,vie,C0619,Hudson,1x Carga GLP 45 kg,1,114000,Efectivo,Entregado,133
+AG-000984,2026-11-27,9,vie,C0452,Florencio Varela,2x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,111
+AG-000985,2026-11-27,17,vie,C0453,La Plata,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,55
+AG-000986,2026-11-28,14,sáb,C0595,Berazategui,1x Garrafa plástica 10 kg + carga | 1x Carga GLP 10 kg,2,244000,Efectivo,Entregado,146
+AG-000987,2026-11-28,19,sáb,C0620,La Plata,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,90
+AG-000988,2026-11-28,10,sáb,C0621,Florencio Varela,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Efectivo,Entregado,99
+AG-000989,2026-11-28,18,sáb,C0622,Berazategui,2x Carga GLP 45 kg,2,228000,Mercado Pago,Entregado,97
+AG-000990,2026-11-28,17,sáb,C0472,Hudson,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,151
+AG-000991,2026-11-28,14,sáb,C0623,Hudson,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,113
+AG-000992,2026-11-28,14,sáb,C0327,Berazategui,1x Garrafa chapa 10 kg (solo envase),1,92000,Mercado Pago,Entregado,136
+AG-000993,2026-11-29,9,dom,C0624,Quilmes,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,117
+AG-000994,2026-11-29,14,dom,C0341,Berazategui,1x Tubo 45 kg + carga,1,482000,Efectivo,Entregado,71
+AG-000995,2026-11-29,17,dom,C0445,Florencio Varela,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,116
+AG-000996,2026-11-29,11,dom,C0625,Florencio Varela,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,57
+AG-000997,2026-11-29,15,dom,C0377,Berazategui,1x Garrafa plástica 10 kg + carga,1,212000,Efectivo,Entregado,112
+AG-000998,2026-11-29,9,dom,C0626,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,103
+AG-000999,2026-11-29,12,dom,C0627,Berazategui,1x Carga GLP 10 kg,1,32000,Efectivo,Entregado,79
+AG-001000,2026-11-29,10,dom,C0628,Florencio Varela,1x Carga GLP 10 kg | 1x Garrafa plástica 10 kg (solo envase),2,212000,Mercado Pago,Entregado,115
+AG-001001,2026-11-29,17,dom,C0496,Berazategui,1x Carga GLP 10 kg,1,32000,Mercado Pago,Entregado,76
+AG-001002,2026-11-29,17,dom,C0629,La Plata,1x Garrafa plástica 10 kg + carga,1,212000,Mercado Pago,Entregado,53
+AG-001003,2026-11-30,19,lun,C0590,Hudson,2x Garrafa chapa 10 kg + carga,2,248000,Mercado Pago,Entregado,128
+AG-001004,2026-11-30,9,lun,C0195,Hudson,1x Carga GLP 45 kg,1,114000,Mercado Pago,Entregado,95
+AG-001005,2026-11-30,10,lun,C0087,Berazategui,1x Carga GLP 10 kg | 1x Carga GLP 10 kg,2,64000,Mercado Pago,Entregado,109

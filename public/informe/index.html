@@ -1,0 +1,1097 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Informe integrador Amarilla Gas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@600;700;800&display=swap">
+<style>
+/* Misma estructura que la consigna (hero, pestañas por etapa, consignas numeradas), con la identidad de Amarilla Gas: carbón + amarillo garrafa, Montserrat */
+:root {
+  --hero:#1F1F1C; --hero-2:#2A2A26; --on-hero:#FFFFFF; --brand:#FFB01D; --on-brand:#1F1F1C;
+  --brand-100:#FFF6E3; --brand-200:#FFE3A6; --brand-400:#F2A20F;
+  --surface:#FFFFFF; --surface-sunken:#FAF8F3; --ink:#1F1F1C; --ink-muted:#5E5A50; --border:#ECE5D6;
+  --link:#8A5800; --ok:#2E7D4F; --bad:#B3402A; --ok-bg:#E5F3EA; --bad-bg:#FBE9E4;
+  --font-display:"Montserrat","Segoe UI",sans-serif; --font-sans:"Inter","Segoe UI",sans-serif;
+  --space-2:8px; --space-4:16px; --space-6:24px; --space-8:32px; --space-12:48px; --space-16:64px;
+  --radius-sm:8px; --radius-md:16px; --radius-lg:28px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --hero:#121210; --hero-2:#22211D; --on-hero:#FFFFFF; --brand:#FFB01D; --on-brand:#1F1F1C;
+  --brand-100:#2A2418; --brand-200:#41351F; --brand-400:#FFC24D;
+  --surface:#181816; --surface-sunken:#121210; --ink:#F3EFE6; --ink-muted:#B4AD9D; --border:#2F2D27;
+  --link:#FFC24D; --ok:#6FCB93; --bad:#F08A72; --ok-bg:#1B2C21; --bad-bg:#33201B; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --hero:#121210; --hero-2:#22211D; --on-hero:#FFFFFF; --brand:#FFB01D; --on-brand:#1F1F1C;
+  --brand-100:#2A2418; --brand-200:#41351F; --brand-400:#FFC24D;
+  --surface:#181816; --surface-sunken:#121210; --ink:#F3EFE6; --ink-muted:#B4AD9D; --border:#2F2D27;
+  --link:#FFC24D; --ok:#6FCB93; --bad:#F08A72; --ok-bg:#1B2C21; --bad-bg:#33201B; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 24px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+h1, h2, h3, h4 { font-family: var(--font-display); margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: var(--link); font-weight: 600; text-underline-offset: 3px; }
+button, select, input { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--brand-400); outline-offset: 2px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.caption { font-size: 11px; line-height: 14px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
+.body-sm { font-size: 13px; line-height: 19px; }
+.muted { color: var(--ink-muted); }
+.wrap { width: 100%; max-width: 1080px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* hero */
+.hero { background: var(--hero); color: var(--on-hero); position: relative; overflow: hidden; }
+.hero .wrap { padding-block: var(--space-12); display: grid; gap: var(--space-8); position: relative; z-index: 1; }
+.hero-top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; }
+.hero-logo { width: 260px; max-width: 70vw; height: auto; display: block; }
+.hero h1 { font-size: clamp(32px, 6vw, 54px); line-height: 1.08; font-weight: 800; max-width: 20ch; }
+.hero h1 em { font-style: normal; color: var(--brand); }
+.hero .sub { font-size: 19px; line-height: 29px; max-width: 58ch; color: #E9E5DA; }
+.hero .arc { position: absolute; right: -8%; bottom: -2px; width: 70%; max-width: 760px; height: auto; opacity: .5; z-index: 0; pointer-events: none; }
+.dates { display: flex; gap: var(--space-4); flex-wrap: wrap; }
+.date-chip { background: var(--hero-2); border-radius: var(--radius-md); padding: var(--space-4) var(--space-6); display: grid; gap: 4px; min-width: 0; flex: 1 1 220px; max-width: 340px; border: 1px solid rgba(255,176,29,.25); }
+.date-chip .caption { color: var(--brand); }
+.date-chip strong { font-family: var(--font-display); font-size: 24px; line-height: 32px; font-weight: 700; }
+.date-chip .when { font-size: 13px; line-height: 19px; color: #D9D4C7; }
+.date-chip a { color: var(--brand); }
+
+/* nav */
+.tabs-bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--surface); border-bottom: 1px solid var(--border); }
+.tabs { display: flex; gap: var(--space-2); overflow-x: auto; padding-block: 12px; scrollbar-width: thin; }
+.tab { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); background: var(--surface-sunken); border-radius: var(--radius-sm); padding: 8px 14px; cursor: pointer; font-weight: 600; font-size: 14px; line-height: 20px; white-space: nowrap; transition: background .15s, color .15s; }
+.tab:hover { background: var(--brand-100); border-color: var(--brand-400); }
+.tab[aria-selected="true"] { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+.tab-n { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; background: var(--brand-200); color: var(--ink); font-size: 12px; font-weight: 700; }
+.tab[aria-selected="true"] .tab-n { background: var(--on-brand); color: var(--brand); }
+
+/* panels */
+main { padding-block: var(--space-12) var(--space-16); }
+.panel { display: grid; gap: var(--space-6); }
+.panel > * { min-width: 0; }
+.panel h2 { font-size: clamp(28px, 4.6vw, 40px); line-height: 1.15; font-weight: 800; max-width: 24ch; }
+.panel h3 { font-size: 22px; line-height: 28px; font-weight: 700; }
+.eyebrow { color: var(--ink-muted); }
+.lead { font-size: 19px; line-height: 29px; max-width: 64ch; }
+.prose { max-width: 68ch; display: grid; gap: var(--space-4); }
+.two { display: grid; gap: var(--space-6); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.three { display: grid; gap: var(--space-4); grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.two > *, .three > * { min-width: 0; }
+.box { background: var(--surface-sunken); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-6); display: grid; gap: 12px; align-content: start; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.chip { background: var(--brand-200); color: var(--ink); border-radius: var(--radius-sm); padding: 5px 11px; font-size: 13px; line-height: 19px; font-weight: 600; }
+.ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; }
+.ol { margin: 0; padding-left: 22px; display: grid; gap: 8px; }
+
+.stat-row { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
+.stat { border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-4) var(--space-6); display: grid; gap: 2px; background: var(--surface); }
+.stat strong { font-family: var(--font-display); font-size: 30px; line-height: 38px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.stat .body-sm { color: var(--ink-muted); }
+
+.stage-grid { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.stage-card { text-align: left; cursor: pointer; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-6); display: grid; gap: 12px; align-content: start; min-width: 0; transition: border-color .15s, background .15s; }
+.stage-card:hover { border-color: var(--brand-400); background: var(--brand-100); }
+.stage-card .caption { color: var(--ink-muted); }
+.stage-card-title { font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 26px; }
+.stage-card-desc { font-size: 14px; line-height: 21px; color: var(--ink-muted); }
+.stage-card-prog, .stage-prog { display: flex; align-items: center; gap: 12px; color: var(--ink-muted); }
+.bar { flex: 1 1 auto; height: 8px; border-radius: 4px; background: var(--brand-200); overflow: hidden; min-width: 60px; }
+.fill { display: block; height: 100%; width: 0; background: var(--brand-400); border-radius: 4px; transition: width .25s; }
+.stage-prog { max-width: 420px; }
+
+.tl { display: grid; gap: 0; max-width: 680px; }
+.tl-row { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: var(--space-4); padding-bottom: var(--space-6); }
+.tl-row:last-child { padding-bottom: 0; }
+.tl-date { font-family: var(--font-display); font-weight: 700; font-size: 18px; line-height: 26px; }
+.tl-date small { display: block; font-family: var(--font-sans); font-size: 13px; line-height: 19px; font-weight: 400; color: var(--ink-muted); }
+.tl-body { border-left: 3px solid var(--brand); padding-left: var(--space-4); display: grid; gap: 4px; }
+.left { color: var(--link); font-weight: 600; }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; line-height: 20px; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+thead th { background: var(--brand-100); font-size: 11px; line-height: 14px; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; color: var(--ink-muted); }
+tbody th { font-weight: 600; min-width: 140px; }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tfoot td, tfoot th { background: var(--brand-100); font-weight: 700; border-bottom: 0; border-top: 2px solid var(--brand-400); }
+.score { width: 72px; padding: 6px 8px; text-align: right; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink); font-variant-numeric: tabular-nums; }
+.pill { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12px; line-height: 18px; font-weight: 700; white-space: nowrap; }
+.pill.ok { background: var(--ok-bg); color: var(--ok); }
+.pill.wait { background: var(--brand-200); color: var(--ink); }
+.pill.bad { background: var(--bad-bg); color: var(--bad); }
+.todo { color: var(--ink-muted); font-style: italic; }
+
+/* consignas + respuestas */
+.items { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-6); }
+.item { display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: var(--space-4); align-items: start; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-6); transition: background .15s, border-color .15s; }
+.item:has(.chk:checked) { border-color: var(--brand-400); }
+.item-n { display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--radius-sm); background: var(--brand); color: var(--on-brand); font-family: var(--font-display); font-weight: 800; font-size: 15px; }
+.item-body { display: grid; gap: var(--space-4); min-width: 0; }
+.item-body > * { min-width: 0; }
+.consigna { color: var(--ink-muted); font-size: 14px; line-height: 21px; max-width: 70ch; padding: 10px 14px; background: var(--surface-sunken); border-radius: var(--radius-sm); border: 1px dashed var(--border); }
+.consigna b { color: var(--ink); font-weight: 600; }
+.answer { display: grid; gap: var(--space-4); max-width: 100%; }
+.answer h4 { font-size: 16px; line-height: 24px; font-weight: 700; }
+.answer p { max-width: 70ch; }
+.item-chk { display: grid; place-items: center; width: 44px; height: 44px; margin: -6px -8px 0 0; cursor: pointer; }
+.chk { width: 22px; height: 22px; accent-color: var(--brand-400); cursor: pointer; }
+.producto { background: var(--hero); color: var(--on-hero); border-radius: var(--radius-lg); padding: var(--space-8); display: grid; gap: 8px; max-width: 800px; }
+.producto .caption { color: var(--brand); }
+.producto p:last-child { font-size: 17px; line-height: 27px; }
+.producto a { color: var(--brand); }
+.pager { display: flex; justify-content: space-between; gap: var(--space-4); flex-wrap: wrap; padding-top: var(--space-4); border-top: 1px solid var(--border); }
+.nav-btn { cursor: pointer; background: var(--surface); border: 1px solid var(--ink); color: var(--ink); border-radius: var(--radius-sm); padding: 10px 18px; font-weight: 600; transition: background .15s; }
+.nav-btn:hover { background: var(--brand-100); }
+.nav-btn.primary { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+.nav-btn.primary:hover { background: var(--brand-400); }
+.note { color: var(--ink-muted); font-size: 13px; line-height: 19px; max-width: 70ch; }
+
+/* imágenes */
+figure { margin: 0; display: grid; gap: 8px; min-width: 0; }
+figcaption { font-size: 13px; line-height: 19px; color: var(--ink-muted); }
+.shot { display: block; width: 100%; height: auto; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--surface-sunken); }
+.diagram { background: #FFFFFF; padding: 8px; }
+.gallery-wrap { display: grid; gap: 12px; }
+.gallery { display: flex; gap: var(--space-4); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; scrollbar-width: thin; }
+.gallery figure { flex: 0 0 auto; width: 210px; scroll-snap-align: start; }
+.gallery.wide figure { width: min(560px, 86vw); }
+.gallery .shot { aspect-ratio: 390 / 760; object-fit: cover; object-position: top; }
+.gallery.wide .shot { aspect-ratio: 1200 / 790; }
+.gallery-ctrl { display: flex; gap: 8px; align-items: center; }
+.icon-btn { cursor: pointer; width: 40px; height: 40px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface-sunken); font-weight: 700; }
+.icon-btn:hover { background: var(--brand-100); border-color: var(--brand-400); }
+video.shot { aspect-ratio: 9 / 16; max-height: 640px; width: auto; max-width: 100%; background: #000; }
+.media-row { display: grid; gap: var(--space-6); grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
+
+/* gráfico */
+.chart-box { border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-6); display: grid; gap: var(--space-4); background: var(--surface); }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+.seg button { border: 0; background: var(--surface-sunken); padding: 7px 14px; cursor: pointer; font-weight: 600; font-size: 14px; }
+.seg button[aria-pressed="true"] { background: var(--hero); color: var(--on-hero); }
+.chart-scroll { overflow-x: auto; }
+#chart { display: block; width: 100%; min-width: 560px; height: auto; }
+#chart .lbl { fill: var(--ink-muted); font-size: 12px; font-family: var(--font-sans); }
+#chart .val { fill: var(--ink); font-size: 11px; font-weight: 700; font-family: var(--font-sans); }
+#chart .grid { stroke: var(--border); }
+#chart .goal { stroke: var(--ink); stroke-dasharray: 4 4; }
+.legend { display: flex; gap: var(--space-4); flex-wrap: wrap; font-size: 13px; color: var(--ink-muted); }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+
+/* calculadora */
+.calc { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+.calc label { font-weight: 600; font-size: 14px; display: grid; gap: 6px; }
+.calc input[type=range] { width: 100%; accent-color: var(--brand-400); }
+.calc select { padding: 8px 10px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); }
+.calc-out { display: grid; gap: 4px; }
+.calc-out strong { font-family: var(--font-display); font-size: 28px; line-height: 34px; font-variant-numeric: tabular-nums; }
+
+/* canvas */
+.bmc { display: grid; gap: 8px; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-areas: "soc act val rel seg" "soc rec val can seg" "cos cos cos ing ing"; }
+.bmc > div { border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px; font-size: 13px; line-height: 19px; background: var(--surface-sunken); display: grid; gap: 6px; align-content: start; min-width: 0; }
+.bmc .caption { color: var(--link); }
+.bmc .val { background: var(--brand-100); border-color: var(--brand-400); }
+
+footer { background: var(--hero); color: var(--on-hero); }
+footer .wrap { padding-block: var(--space-8); display: flex; align-items: center; gap: var(--space-6); flex-wrap: wrap; }
+footer img { width: 170px; height: auto; display: block; }
+footer .caption { color: #D9D4C7; }
+
+@media (max-width: 860px) {
+  .three, .media-row { grid-template-columns: minmax(0, 1fr); }
+  .bmc { grid-template-columns: minmax(0, 1fr); grid-template-areas: "val" "seg" "can" "rel" "ing" "rec" "act" "soc" "cos"; }
+}
+@media (max-width: 760px) {
+  .two, .calc { grid-template-columns: minmax(0, 1fr); }
+  .item { grid-template-columns: 32px minmax(0, 1fr); padding: var(--space-4); }
+  .item-chk { grid-column: 1 / -1; justify-self: start; margin: 0; width: auto; height: auto; display: flex; align-items: center; min-height: 44px; }
+  .item-chk::after { content: "Marcar como revisada"; font-size: 13px; line-height: 19px; margin-left: 8px; color: var(--ink-muted); }
+  .producto { padding: var(--space-6); }
+  .tl-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .tab-l { display: none; }
+  .tab[aria-selected="true"] .tab-l { display: inline; }
+  main { padding-block: var(--space-8) var(--space-12); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="arc" viewBox="0 0 800 120" fill="none" aria-hidden="true"><path d="M0 118C170 30 430 -8 800 8C470 4 190 40 0 118Z" fill="#FFB01D"></path></svg>
+  <div class="wrap">
+    <div class="hero-top">
+      <img class="hero-logo" src="img/logo-oscuro.svg" alt="Amarilla Gas" width="260" height="36">
+      <p class="caption">Diplomatura en Inteligencia Artificial Práctica · UB Educación Continua</p>
+    </div>
+    <h1>Informe integrador: <em>Amarilla Gas</em></h1>
+    <p class="sub">Una app web para pedir garrafas y cargas de GLP desde el celular, construida con IA, desde la arquitectura hasta su salida al mercado. Este informe responde, etapa por etapa, cada consigna del trabajo práctico.</p>
+    <div class="dates">
+      <div class="date-chip"><span class="caption">Maquetado o MVP</span><strong>3 de diciembre</strong><span class="when">Demo de la app publicada · <span id="left-hito">Faltan 2 días</span></span></div>
+      <div class="date-chip"><span class="caption">Entrega final</span><strong>17 de diciembre</strong><span class="when">Informe, prototipo, piezas y presentación · <span id="left-entrega">Faltan 16 días</span></span></div>
+      <div class="date-chip"><span class="caption">Prototipo funcionando</span><strong>En línea</strong><span class="when"><a href="https://diplomaturamarilla-gas.netlify.app" target="_blank" rel="noopener">diplomaturamarilla-gas.netlify.app</a></span></div>
+    </div>
+  </div>
+</header>
+
+<div class="tabs-bar"><div class="wrap"><nav class="tabs" role="tablist" aria-label="Secciones del informe">
+  <button type="button" role="tab" class="tab" data-target="resumen" aria-selected="true">Resumen</button>
+  <button type="button" role="tab" class="tab" data-target="etapa-1" aria-selected="false"><span class="tab-n">1</span><span class="tab-l">Diseño</span></button>
+  <button type="button" role="tab" class="tab" data-target="etapa-2" aria-selected="false"><span class="tab-n">2</span><span class="tab-l">Desarrollo</span></button>
+  <button type="button" role="tab" class="tab" data-target="etapa-3" aria-selected="false"><span class="tab-n">3</span><span class="tab-l">Justificación</span></button>
+  <button type="button" role="tab" class="tab" data-target="etapa-4" aria-selected="false"><span class="tab-n">4</span><span class="tab-l">Negocio</span></button>
+  <button type="button" role="tab" class="tab" data-target="etapa-5" aria-selected="false"><span class="tab-n">5</span><span class="tab-l">Marketing</span></button>
+  <button type="button" role="tab" class="tab" data-target="registro-ia" aria-selected="false">Registro IA</button>
+  <button type="button" role="tab" class="tab" data-target="evaluacion" aria-selected="false">Evaluación</button>
+</nav></div></div>
+
+<main><div class="wrap">
+
+<!-- ============================ RESUMEN ============================ -->
+<section class="panel" data-panel="resumen" aria-label="Resumen">
+  <p class="caption eyebrow">Resumen ejecutivo</p>
+  <h2>Tu gas, a un toque</h2>
+  <p class="lead">Amarilla Gas es una aplicación web, pensada primero para el celular, que permite a una distribuidora de gas licuado (GLP) vender garrafas y cargas por internet y coordinar la entrega a domicilio. El cliente se registra, carga su domicilio, arma el pedido, elige pagar en efectivo o con Mercado Pago y recibe un correo de confirmación. La empresa gestiona pedidos, entregas, repartidores, precios y clientes desde un panel con indicadores.</p>
+  <div class="stat-row">
+    <div class="stat"><span class="caption muted">Pedidos simulados</span><strong>1.005</strong><span class="body-sm">3 meses, 629 clientes</span></div>
+    <div class="stat"><span class="caption muted">A tiempo antes de las 18 h</span><strong>81 %</strong><span class="body-sm">Entregas en 2 horas o menos</span></div>
+    <div class="stat"><span class="caption muted">A tiempo después de las 18 h</span><strong style="color:var(--bad)">19 %</strong><span class="body-sm">El primer problema a resolver</span></div>
+    <div class="stat"><span class="caption muted">Pruebas automáticas</span><strong>20</strong><span class="body-sm">Recorren todo el circuito</span></div>
+  </div>
+  <p class="prose">La construimos con inteligencia artificial: Claude escribió el código a partir de un pedido detallado, y usamos IA también para el análisis de datos, el plan de negocio, el rediseño del logo y las piezas de marketing. Con los datos simulados detectamos que después de las 18 h solo la mitad de las entregas cumple el plazo de 2 horas. Esa es la primera decisión operativa que la app permite tomar.</p>
+
+  <p>Probá la app en <a href="https://diplomaturamarilla-gas.netlify.app" target="_blank" rel="noopener">diplomaturamarilla-gas.netlify.app</a>.</p>
+
+  <h3>Las cinco etapas, respondidas</h3>
+  <div class="stage-prog"><span class="bar"><span class="fill" id="total-fill"></span></span><span class="body-sm" id="total-count">0 de 27 consignas revisadas</span></div>
+  <p class="note">Cada consigna tiene su respuesta debajo. El grupo puede marcarla como revisada; la marca se guarda solo en este navegador.</p>
+  <div class="stage-grid">
+    <button type="button" class="stage-card" data-go="etapa-1"><span class="caption">Etapa 1 de 5</span><span class="stage-card-title">Diseño de la aplicación y arquitectura</span><span class="stage-card-desc">Usuarios, funcionalidades priorizadas, diagrama y herramientas de IA.</span><span class="stage-card-prog"><span class="bar"><span class="fill" data-fill="1"></span></span><span class="body-sm" data-count="1">0 de 5</span></span></button>
+    <button type="button" class="stage-card" data-go="etapa-2"><span class="caption">Etapa 2 de 5</span><span class="stage-card-title">Desarrollo y analítica de datos</span><span class="stage-card-desc">Prototipo publicado, capturas, indicadores y análisis de 1.005 pedidos.</span><span class="stage-card-prog"><span class="bar"><span class="fill" data-fill="2"></span></span><span class="body-sm" data-count="2">0 de 6</span></span></button>
+    <button type="button" class="stage-card" data-go="etapa-3"><span class="caption">Etapa 3 de 5</span><span class="stage-card-title">Justificación e implementación</span><span class="stage-card-desc">Problema, contexto pyme, plan de 8 semanas, barreras y beneficios.</span><span class="stage-card-prog"><span class="bar"><span class="fill" data-fill="3"></span></span><span class="body-sm" data-count="3">0 de 5</span></span></button>
+    <button type="button" class="stage-card" data-go="etapa-4"><span class="caption">Etapa 4 de 5</span><span class="stage-card-title">Modelo de negocio</span><span class="stage-card-desc">Canvas, suscripción en marca blanca, 3 planes, costos y competencia.</span><span class="stage-card-prog"><span class="bar"><span class="fill" data-fill="4"></span></span><span class="body-sm" data-count="4">0 de 5</span></span></button>
+    <button type="button" class="stage-card" data-go="etapa-5"><span class="caption">Etapa 5 de 5</span><span class="stage-card-title">Comercialización, marketing y piezas audiovisuales</span><span class="stage-card-desc">Público, estrategia, plan de 4 semanas, video y 2 piezas.</span><span class="stage-card-prog"><span class="bar"><span class="fill" data-fill="5"></span></span><span class="body-sm" data-count="5">0 de 6</span></span></button>
+  </div>
+
+  <h3>Entregables y dónde están</h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Entregable</th><th scope="col">Dónde está</th><th scope="col">Estado</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Informe integrador</th><td>Esta página (etapas 1 a 5) y su versión en Word</td><td><span class="pill ok">Listo</span></td></tr>
+      <tr><th scope="row">Prototipo</th><td>App publicada en Netlify, código en GitHub y capturas en la etapa 2</td><td><span class="pill ok">Funcionando</span></td></tr>
+      <tr><th scope="row">Piezas audiovisuales</th><td>Video, 2 piezas gráficas y guion con storyboard (etapa 5)</td><td><span class="pill ok">Listo</span></td></tr>
+      <tr><th scope="row">Registro del proceso con IA</th><td>Pestaña “Registro IA”</td><td><span class="pill wait">Completar 1 fila</span></td></tr>
+      <tr><th scope="row">Presentación grupal</th><td>Presentación de diapositivas aparte, con participación de todos</td><td><span class="pill wait">Repartir partes</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Fechas clave</h3>
+  <div class="tl">
+    <div class="tl-row"><div class="tl-date">24 nov<small>2026</small></div><div class="tl-body"><strong>Construcción de la app</strong><p>Primera versión completa con Claude: tienda, panel, base de datos, correo y pruebas.</p></div></div>
+    <div class="tl-row"><div class="tl-date">Nov–dic<small>2026</small></div><div class="tl-body"><strong>Mejoras sobre el prototipo</strong><p>Cancelación por el cliente, avisos por correo en cada estado, avisos internos al negocio, perfil de repartidor con permisos, promo de canje y logo nuevo animado.</p></div></div>
+    <div class="tl-row"><div class="tl-date">3 dic<small>2026</small></div><div class="tl-body"><strong>Maquetado o MVP</strong><p>Demo en vivo de la app publicada, con el usuario cliente y el administrador.</p><p class="left" id="left-hito-2">Faltan 2 días</p></div></div>
+    <div class="tl-row"><div class="tl-date">17 dic<small>2026</small></div><div class="tl-body"><strong>Entrega final</strong><p>Informe, prototipo, piezas audiovisuales, registro con IA y presentación.</p><p class="left" id="left-entrega-2">Faltan 16 días</p></div></div>
+  </div>
+  <div class="pager"><span></span><button type="button" class="nav-btn primary" data-go="etapa-1">Empezar por la etapa 1 →</button></div>
+</section>
+
+<!-- ============================ ETAPA 1 ============================ -->
+<section class="panel" data-panel="etapa-1" hidden aria-label="Etapa 1">
+  <p class="caption eyebrow">Etapa 1 de 5</p>
+  <h2>Diseño de la aplicación y arquitectura</h2>
+  <p class="lead">Qué construimos, para quién y con qué herramientas. Partimos de un problema real: los pedidos de gas entran por un 0800 o por WhatsApp, sin confirmación ni seguimiento.</p>
+  <div class="stage-prog"><span class="bar"><span class="fill" data-fill="1"></span></span><span class="body-sm" data-count="1">0 de 5</span></div>
+  <h3>Consignas y respuestas</h3>
+  <ol class="items">
+    <li class="item"><span class="item-n">1</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Describan la aplicación en un párrafo, indicando el problema que resuelve, quién la usa y qué resultado concreto entrega.</p>
+      <div class="answer">
+        <p>Amarilla Gas es una distribuidora de gas licuado de petróleo (GLP) que incorpora una aplicación pensada para la comodidad de sus clientes: pueden comprar recargas o garrafas nuevas desde el celular y recibirlas en su domicilio. Resuelve un problema operativo concreto: hoy los pedidos llegan por un 0800 o por WhatsApp, sin confirmación formal de compra ni avisos de envío en camino. La plataforma digitaliza el canal de venta, aporta trazabilidad de punta a punta y permite seguir de cerca a cada cliente.</p>
+        <p>Cada solicitud queda registrada con un número de pedido único, un precio calculado por el sistema y una confirmación automática por correo. Todo alimenta un panel donde administración y reparto ven en tiempo real qué entregar y qué cobrar, con indicadores de desempeño comercial.</p>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-1-1" data-key="1-1" data-stage="1"><span class="visually-hidden">Marcar consigna 1 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">2</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Definan los usuarios y los casos de uso principales, con al menos tres funcionalidades priorizadas.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Usuario</th><th scope="col">Qué necesita</th><th scope="col">Ejemplo</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cliente hogar</th><td>Pedir gas rápido sin llamar y saber cuándo llega</td><td>Lucía pide 2 cargas de 10 kg desde el celular a la noche</td></tr>
+            <tr><th scope="row">Cliente comercio</th><td>Pedir tubos de 45 kg y repetir la compra</td><td>Una rotisería usa “Volver a comprar” cada semana</td></tr>
+            <tr><th scope="row">Administración</th><td>Ver pedidos, cambiar precios, asignar repartidores, saber cuánto se vendió</td><td>Sube el precio de la carga y los combos se recalculan solos</td></tr>
+            <tr><th scope="row">Repartidor</th><td>Ver solo sus entregas, ir al domicilio y marcar el estado</td><td>Abre “Mis entregas”, marca “En camino” y después “Entregado”</td></tr>
+          </tbody>
+        </table></div>
+        <h4>Funcionalidades priorizadas</h4>
+        <ol class="ol">
+          <li><b>Comprar en pocos pasos:</b> catálogo con precio calculado (envase + carga), carrito y confirmación con número de pedido.</li>
+          <li><b>Elegir cómo pagar:</b> efectivo contra entrega (queda “pendiente de pago” hasta que se cobra) o Mercado Pago (se confirma solo con la respuesta de la pasarela).</li>
+          <li><b>Avisar y seguir el pedido:</b> correo de confirmación, un aviso por cada cambio de estado y “Mis pedidos” con el seguimiento.</li>
+          <li><b>Gestionar el negocio:</b> panel con indicadores, pedidos, entregas, productos, precios, clientes, permisos y repartidores.</li>
+          <li><b>Recordar al cliente:</b> varios domicilios con mapa, “Volver a comprar” y cancelación mientras el pedido no se empezó a preparar.</li>
+        </ol>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-1-2" data-key="1-2" data-stage="1"><span class="visually-hidden">Marcar consigna 2 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">3</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Diseñen la arquitectura de la aplicación, indicando qué entra, qué procesa la IA y qué sale.</p>
+      <div class="answer">
+        <p>La tienda y el panel funcionan hoy sin IA en tiempo real; la capa de IA trabaja sobre los datos que la tienda genera. La IA se usó para construir la app, probarla y analizar sus datos.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Capa</th><th scope="col">Qué es</th><th scope="col">Estado</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Entra</th><td>Datos del cliente (nombre, teléfono, domicilio con mapa), productos y cantidades, medio de pago, cambios de estado que carga el personal o el repartidor, precios que define la administración</td><td><span class="pill ok">Funcionando</span></td></tr>
+            <tr><th scope="row">Procesa (sistema)</th><td>Calcula precios en el servidor, guarda el pedido, evita duplicados, controla permisos por rol (cliente, admin, repartidor), registra la historia de cada pedido</td><td><span class="pill ok">Funcionando</span></td></tr>
+            <tr><th scope="row">Procesa (IA)</th><td>1) Claude generó el código y lo probó sobre el repositorio de GitHub, con pruebas automáticas que recorren todo el circuito. 2) Claude analiza la exportación de pedidos y produce el informe: demanda por día y hora, cumplimiento del plazo, zonas y recompra.</td><td><span class="pill ok">Hecho</span></td></tr>
+            <tr><th scope="row">Sale</th><td>La app publicada en Netlify, con sus pantallas para el cliente, el repartidor y el panel administrativo. Pantalla y correo de confirmación, avisos de “En preparación”, “En camino” y “Entregado”, aviso interno al negocio por pedido nuevo o cancelado, seguimiento en “Mis pedidos” e indicadores del panel</td><td><span class="pill ok">Funcionando</span></td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-1-3" data-key="1-3" data-stage="1"><span class="visually-hidden">Marcar consigna 3 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">4</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Elijan las herramientas de IA que van a usar y justifiquen qué rol cumple cada una y por qué la prefieren frente a las otras.</p>
+      <div class="answer">
+        <div class="three">
+          <div class="box"><span class="chip" style="justify-self:start">Principal</span><h4>Claude</h4><p class="body-sm">Diseñó la base de datos, escribió todo el código, corrió las pruebas automáticas, redactó la documentación y este informe, analizó los datos, rediseñó el logo y armó las piezas y el video.</p><p class="body-sm muted"><b>Por qué:</b> trabaja sobre un repositorio real: crea archivos, ejecuta pruebas y corrige errores. Con un pedido largo y detallado mantuvo todos los requisitos sin perder ninguno. Además nos sentimos cómodas con ella y es la que tenemos paga.</p></div>
+          <div class="box"><span class="chip" style="justify-self:start">Apoyo</span><h4>ChatGPT</h4><p class="body-sm">Ordenar la idea inicial y redactar el pedido largo (prompt) que se le dio a Claude.</p><p class="body-sm muted"><b>Por qué:</b> es bueno para conversar una idea y pulir textos antes de pasarlos a desarrollo.</p></div>
+          <div class="box"><span class="chip" style="justify-self:start">Apoyo</span><h4>Gemini / Google AI Studio</h4><p class="body-sm">Mejorar el texto del informe y generar imágenes y video.</p><p class="body-sm muted"><b>Por qué:</b> lo tenemos pago y es muy práctico para generar imágenes.</p></div>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-1-4" data-key="1-4" data-stage="1"><span class="visually-hidden">Marcar consigna 4 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">5</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Presenten el diseño en un esquema o diagrama de arquitectura, acompañado de una breve descripción de cada componente.</p>
+      <div class="answer">
+        <figure><img class="shot diagram" src="img/diagrama.jpg" alt="Diagrama de arquitectura: cliente y panel usan la app web en Netlify, que guarda en Supabase (autenticación, base PostgreSQL, funciones del servidor, imágenes); salen correo y Mercado Pago; la capa de IA con Claude construyó el código y analiza los pedidos" width="1400" height="933" loading="lazy"><figcaption>Arquitectura de Amarilla Gas: la tienda guarda todo en Supabase y la IA trabaja sobre esos datos.</figcaption></figure>
+        <ul class="ul">
+          <li><b>Cliente, panel y repartidor:</b> usan la app desde el navegador del celular o la computadora; cada perfil entra directo a su pantalla de inicio.</li>
+          <li><b>App web:</b> pantallas hechas con React, instalable en el celular (PWA) y publicada en Netlify. Se actualiza sola cuando hay una versión nueva.</li>
+          <li><b>Supabase:</b> guarda los datos en PostgreSQL, controla quién ve qué fila (permisos por rol) y calcula los precios en el servidor para que nadie los cambie desde el navegador.</li>
+          <li><b>Funciones del servidor:</b> envían el correo de confirmación, los avisos de cada estado y los avisos internos al negocio, una sola vez por evento.</li>
+          <li><b>Capa de IA:</b> Claude construyó la app, la probó sobre el código en GitHub y analiza los pedidos exportados sin datos personales.</li>
+        </ul>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-1-5" data-key="1-5" data-stage="1"><span class="visually-hidden">Marcar consigna 5 como revisada</span></label></li>
+  </ol>
+  <aside class="producto"><p class="caption">Producto de la etapa</p><p>Documento de diseño con la descripción de la aplicación, los casos de uso, el diagrama de arquitectura y la justificación de las herramientas elegidas.</p></aside>
+  <div class="pager"><button type="button" class="nav-btn" data-go="resumen">← Resumen</button><button type="button" class="nav-btn primary" data-go="etapa-2">Etapa 2 →</button></div>
+</section>
+
+<!-- ============================ ETAPA 2 ============================ -->
+<section class="panel" data-panel="etapa-2" hidden aria-label="Etapa 2">
+  <p class="caption eyebrow">Etapa 2 de 5</p>
+  <h2>Desarrollo y analítica de datos</h2>
+  <p class="lead">La idea convertida en un prototipo que funciona de verdad: guarda datos reales en una base PostgreSQL, valida formularios y recorre el circuito completo de compra, reparto y cobro.</p>
+  <div class="stage-prog"><span class="bar"><span class="fill" data-fill="2"></span></span><span class="body-sm" data-count="2">0 de 6</span></div>
+  <h3>Consignas y respuestas</h3>
+  <ol class="items">
+    <li class="item"><span class="item-n">1</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Desarrollen un prototipo funcional de la aplicación utilizando las herramientas definidas en la etapa 1.</p>
+      <div class="answer">
+        <p>Publicado en <a href="https://diplomaturamarilla-gas.netlify.app" target="_blank" rel="noopener">diplomaturamarilla-gas.netlify.app</a>, con el código en GitHub. No es una maqueta: 20 pruebas automáticas recorren precios, pedidos duplicados, permisos por rol, cancelaciones, avisos por correo y el precio histórico de cada pedido.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Módulo</th><th scope="col">Qué se puede probar</th><th scope="col">Estado</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Bienvenida e ingreso</th><td>Logo animado, promo de canje de garrafa de chapa por plástica, registro con validaciones y recuperación de contraseña</td><td><span class="pill ok">Funciona</span></td></tr>
+            <tr><th scope="row">Domicilios</th><td>Varios domicilios, uno habitual, ubicación en mapa</td><td><span class="pill ok">Funciona</span></td></tr>
+            <tr><th scope="row">Catálogo y carrito</th><td>Cargas de 10 y 45 kg, envases con o sin carga, precio calculado solo</td><td><span class="pill ok">Funciona</span></td></tr>
+            <tr><th scope="row">Pago en efectivo</th><td>Pedido “pendiente de pago” hasta que se cobra en la entrega</td><td><span class="pill ok">Funciona</span></td></tr>
+            <tr><th scope="row">Mercado Pago</th><td>Integración programada; falta cargar las credenciales de la empresa</td><td><span class="pill wait">Preparado</span></td></tr>
+            <tr><th scope="row">Correos</th><td>Confirmación con diseño institucional, un aviso por cada estado y avisos internos al negocio</td><td><span class="pill ok">Funciona</span></td></tr>
+            <tr><th scope="row">Mis pedidos</th><td>Historial, seguimiento con el camión, “Volver a comprar” y cancelación con motivo</td><td><span class="pill ok">Funciona</span></td></tr>
+            <tr><th scope="row">Repartidor</th><td>“Mis entregas” con sus pedidos asignados; marca “En camino” y “Entregado”</td><td><span class="pill ok">Funciona</span></td></tr>
+            <tr><th scope="row">Panel administrativo</th><td>Indicadores, pedidos, entregas, asignación de repartidor, productos, precios, clientes y permisos</td><td><span class="pill ok">Funciona</span></td></tr>
+          </tbody>
+        </table></div>
+        <div class="gallery-wrap">
+          <div class="gallery-ctrl"><h4 style="flex:1">Capturas desde el celular</h4><button type="button" class="icon-btn" data-scroll="g-mob" data-dir="-1" aria-label="Capturas anteriores">←</button><button type="button" class="icon-btn" data-scroll="g-mob" data-dir="1" aria-label="Capturas siguientes">→</button></div>
+          <div class="gallery" id="g-mob" tabindex="0" aria-label="Capturas de la app en el celular">
+            <figure><img class="shot" src="img/m-bienvenida-nueva.jpg" alt="Bienvenida con el logo nuevo" loading="lazy"><figcaption>Bienvenida con el logo nuevo</figcaption></figure>
+            <figure><img class="shot" src="img/m-catalogo.jpg" alt="Catálogo" loading="lazy"><figcaption>Catálogo con precio calculado</figcaption></figure>
+            <figure><img class="shot" src="img/m-carrito.jpg" alt="Carrito" loading="lazy"><figcaption>Carrito</figcaption></figure>
+            <figure><img class="shot" src="img/m-confirmar.jpg" alt="Confirmar pedido" loading="lazy"><figcaption>Confirmar: domicilio y pago</figcaption></figure>
+            <figure><img class="shot" src="img/m-confirmacion.jpg" alt="Pedido confirmado" loading="lazy"><figcaption>Pedido confirmado con número</figcaption></figure>
+            <figure><img class="shot" src="img/m-email.jpg" alt="Correo de confirmación" loading="lazy"><figcaption>Correo de confirmación</figcaption></figure>
+            <figure><img class="shot" src="img/m-detalle.jpg" alt="Detalle del pedido" loading="lazy"><figcaption>Detalle en “Mis pedidos”</figcaption></figure>
+            <figure><img class="shot" src="img/m-seguimiento.jpg" alt="Seguimiento con camión" loading="lazy"><figcaption>Seguimiento con el camión</figcaption></figure>
+            <figure><img class="shot" src="img/m-repartidor.jpg" alt="Mis entregas del repartidor" loading="lazy"><figcaption>Repartidor: “Mis entregas”</figcaption></figure>
+            <figure><img class="shot" src="img/m-panel.jpg" alt="Panel en el celular" loading="lazy"><figcaption>Panel en el celular</figcaption></figure>
+          </div>
+        </div>
+        <div class="gallery-wrap">
+          <div class="gallery-ctrl"><h4 style="flex:1">Panel administrativo en la computadora</h4><button type="button" class="icon-btn" data-scroll="g-desk" data-dir="-1" aria-label="Capturas anteriores">←</button><button type="button" class="icon-btn" data-scroll="g-desk" data-dir="1" aria-label="Capturas siguientes">→</button></div>
+          <div class="gallery wide" id="g-desk" tabindex="0" aria-label="Capturas del panel administrativo">
+            <figure><img class="shot" src="img/d-dashboard.jpg" alt="Indicadores" loading="lazy"><figcaption>Indicadores</figcaption></figure>
+            <figure><img class="shot" src="img/d-pedidos.jpg" alt="Panel de pedidos" loading="lazy"><figcaption>Pedidos y cambio de estado</figcaption></figure>
+            <figure><img class="shot" src="img/d-entregas.jpg" alt="Entregas" loading="lazy"><figcaption>Entregas con mapa</figcaption></figure>
+            <figure><img class="shot" src="img/d-asignar.jpg" alt="Asignación de repartidor" loading="lazy"><figcaption>Asignar repartidor a cada pedido</figcaption></figure>
+            <figure><img class="shot" src="img/d-permisos.jpg" alt="Permisos de perfiles" loading="lazy"><figcaption>Permisos: cliente, repartidor o admin</figcaption></figure>
+            <figure><img class="shot" src="img/d-productos.jpg" alt="Productos y precios" loading="lazy"><figcaption>Productos y precios</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-2-1" data-key="2-1" data-stage="2"><span class="visually-hidden">Marcar consigna 1 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">2</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Documenten el proceso de construcción, con los prompts principales, las iteraciones y los ajustes que fueron necesarios.</p>
+      <div class="answer">
+        <p>La primera versión se construyó en un día de trabajo con Claude, y después se fue mejorando en conversaciones separadas, cada una publicada como un cambio revisado en GitHub. El detalle de prompts está en la pestaña “Registro IA”.</p>
+        <div class="tl">
+          <div class="tl-row"><div class="tl-date">Paso 1</div><div class="tl-body"><strong>Pedido inicial</strong><p>Un prompt largo con 16 apartados: identidad visual, pantallas, precios, pagos, correo, panel, base de datos, seguridad y recorrido de compra, más el flyer de la empresa.</p></div></div>
+          <div class="tl-row"><div class="tl-date">Paso 2</div><div class="tl-body"><strong>Base de datos</strong><p>Claude propuso Supabase o Firebase; elegimos Supabase porque es relacional y trae permisos por usuario incorporados.</p></div></div>
+          <div class="tl-row"><div class="tl-date">Paso 3</div><div class="tl-body"><strong>Construcción y pruebas</strong><p>Módulo por módulo, con datos de prueba y pruebas automáticas hasta que pasaron todas. Además probamos a mano entre las integrantes y corregimos con Claude lo que encontramos.</p></div></div>
+          <div class="tl-row"><div class="tl-date">Paso 4</div><div class="tl-body"><strong>Publicación</strong><p>Código en GitHub, app en Netlify y envío de correos por Gmail.</p></div></div>
+          <div class="tl-row"><div class="tl-date">Paso 5</div><div class="tl-body"><strong>Mejoras</strong><p>Cancelación por el cliente y avisos por estado; avisos internos al negocio; perfil repartidor y permisos; PWA que se actualiza sola; promo de canje; logo nuevo con animación.</p></div></div>
+        </div>
+        <div class="box"><h4>Ajustes que fueron necesarios</h4>
+          <ul class="ul">
+            <li>El envase de 45 kg se interpretó como envase vacío ($368.000; con carga, $482.000).</li>
+            <li>El plazo de 2 horas quedó configurable y se muestra como estimado, no como promesa fija.</li>
+            <li>Mercado Pago quedó preparado sin simular una conexión que no existe.</li>
+            <li>Se ajustó la configuración del envío de correos y cada aviso se manda una sola vez.</li>
+            <li>El rol de un usuario solo lo cambia un administrador, desde una función del servidor.</li>
+          </ul>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-2-2" data-key="2-2" data-stage="2"><span class="visually-hidden">Marcar consigna 2 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">3</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Definan qué datos genera o utiliza la aplicación y cómo se recolectarían.</p>
+      <div class="answer">
+        <p>Todos los datos se guardan solos en la base cada vez que alguien usa la app; no hace falta cargarlos a mano.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Dato</th><th scope="col">Cómo se recolecta</th><th scope="col">Para qué sirve</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pedidos (fecha, hora, productos, cantidades, total)</th><td>Al confirmar la compra</td><td>Ventas, productos más pedidos, horarios pico</td></tr>
+            <tr><th scope="row">Domicilio y localidad, con coordenadas</th><td>Formulario de domicilio y mapa</td><td>Zonas de reparto y rutas</td></tr>
+            <tr><th scope="row">Medio y estado del pago</th><td>Elección del cliente y respuesta de Mercado Pago o cobro en efectivo</td><td>Cobranza y adopción del pago digital</td></tr>
+            <tr><th scope="row">Historia de estados con hora y autor</th><td>Cada cambio del personal, del repartidor, del cliente o de la pasarela</td><td>Tiempo real de entrega contra el plazo prometido</td></tr>
+            <tr><th scope="row">Repartidor asignado</th><td>Asignación desde el panel</td><td>Carga de trabajo y cumplimiento por repartidor</td></tr>
+            <tr><th scope="row">Cancelaciones y motivo</th><td>El cliente cancela desde “Mis pedidos”</td><td>Entender por qué se pierde una venta</td></tr>
+            <tr><th scope="row">Clientes y recompras</th><td>Registro y pedidos por cliente</td><td>Fidelización</td></tr>
+            <tr><th scope="row">Correos enviados o fallidos</th><td>Registro automático de cada aviso</td><td>Confiabilidad de las notificaciones</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-2-3" data-key="2-3" data-stage="2"><span class="visually-hidden">Marcar consigna 3 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">4</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Propongan indicadores para medir si la aplicación funciona, con al menos tres métricas y su forma de análisis.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Indicador</th><th scope="col">Cómo se calcula</th><th scope="col">Meta inicial</th><th scope="col">Cómo se analiza</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Entregas a tiempo</th><td>Entregados en 2 horas o menos ÷ entregados</td><td>85 %</td><td>Por franja horaria, localidad y repartidor, cada semana</td></tr>
+            <tr><th scope="row">Ticket promedio</th><td>Ventas ÷ pedidos entregados</td><td>Subir 5 % por trimestre</td><td>Por mes y por tipo de producto</td></tr>
+            <tr><th scope="row">Clientes que vuelven</th><td>Clientes con 2 o más pedidos ÷ clientes</td><td>50 % a los 3 meses</td><td>Mensual</td></tr>
+            <tr><th scope="row">Pedidos cancelados</th><td>Cancelados ÷ total</td><td>Menos de 3 %</td><td>Revisar el motivo que deja el cliente</td></tr>
+            <tr><th scope="row">Pago digital</th><td>Pedidos con Mercado Pago ÷ total</td><td>40 %</td><td>Mensual, cuando Mercado Pago esté activo</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-2-4" data-key="2-4" data-stage="2"><span class="visually-hidden">Marcar consigna 4 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">5</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Realicen un análisis de datos de ejemplo (reales o simulados) usando alguna de las herramientas de IA, e interpreten qué decisiones permitiría tomar.</p>
+      <div class="answer">
+        <p>Como la app es nueva, simulamos 3 meses de pedidos (1.005 pedidos de 629 clientes, del 1 de septiembre al 30 de noviembre de 2026) con supuestos realistas: más pedidos los fines de semana, menos a medida que llega el calor y más pago digital con el tiempo. Los números los calculó un programa en Python escrito por Claude; después Claude los interpretó. Archivo: <a href="img/datos-simulados-pedidos.csv">datos-simulados-pedidos.csv</a>.</p>
+        <div class="chart-box">
+          <div style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+            <h4>Pedidos por hora del día</h4>
+            <div class="seg" role="group" aria-label="Qué mostrar"><button type="button" data-mode="ontime" aria-pressed="true">% entregado a tiempo</button><button type="button" data-mode="count" aria-pressed="false">Cantidad de pedidos</button></div>
+          </div>
+          <div class="chart-scroll"><svg id="chart" viewBox="0 0 720 280" role="img" aria-label="Gráfico de pedidos por hora"></svg></div>
+          <div class="legend"><span><i style="background:var(--brand-400)"></i>Antes de las 18 h</span><span><i style="background:var(--bad)"></i>Desde las 18 h</span><span id="goal-legend"><i style="background:transparent;border:1px dashed var(--ink)"></i>Meta 85 %</span></div>
+          <p class="body-sm" id="chart-note">A partir de las 18 h el cumplimiento cae del 81 % al 52 %, justo cuando llega el 31 % de los pedidos.</p>
+        </div>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Indicador</th><th scope="col">Resultado simulado</th><th scope="col">Meta</th><th scope="col">Situación</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Entregas a tiempo</th><td>72 % (81 % antes de las 18 h, 52 % después)</td><td>85 %</td><td><span class="pill bad">Por debajo</span></td></tr>
+            <tr><th scope="row">Ticket promedio</th><td>$166.133</td><td>+5 % por trimestre</td><td><span class="pill wait">Línea de base</span></td></tr>
+            <tr><th scope="row">Clientes que volvieron</th><td>42 %</td><td>50 %</td><td><span class="pill wait">Cerca</span></td></tr>
+            <tr><th scope="row">Pedidos cancelados</th><td>4,1 %</td><td>Menos de 3 %</td><td><span class="pill bad">Por encima</span></td></tr>
+            <tr><th scope="row">Pago con Mercado Pago</th><td>De 33 % en septiembre a 42 % en noviembre</td><td>40 %</td><td><span class="pill ok">Cumplida</span></td></tr>
+          </tbody>
+        </table></div>
+        <div class="two">
+          <div class="box"><h4>Qué más mostraron los datos</h4>
+            <ul class="ul body-sm">
+              <li><b>Fines de semana:</b> sábados y domingos tienen unos 175 pedidos cada uno, contra 122 los lunes (43 % más).</li>
+              <li><b>Horarios pico:</b> 11 h y 18 h. El 31 % de los pedidos llega después de las 18 h, cuando el teléfono ya no atiende.</li>
+              <li><b>Temporada:</b> de 375 pedidos en septiembre a 283 en noviembre por el calor.</li>
+              <li><b>Producto estrella:</b> la carga de 10 kg (830 unidades), lejos de la de 45 kg (238).</li>
+              <li><b>Zonas:</b> Berazategui concentra el 34 % de los pedidos.</li>
+            </ul>
+          </div>
+          <div class="box"><h4>Decisiones que permite tomar</h4>
+            <ol class="ol body-sm">
+              <li>Sumar un repartidor de 17 a 22 h (ahora se lo puede asignar desde el panel) o, mientras tanto, mostrar un plazo de 3 horas para los pedidos de la noche.</li>
+              <li>Reforzar stock y personal los fines de semana.</li>
+              <li>Para el verano, promociones de tubos de 45 kg a comercios, que consumen todo el año.</li>
+              <li>Recordatorio de recarga a los 30 días para llevar la recompra del 42 % al 50 %.</li>
+              <li>Leer el motivo de cada cancelación para bajar del 4,1 % al 3 %.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-2-5" data-key="2-5" data-stage="2"><span class="visually-hidden">Marcar consigna 5 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">6</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Identifiquen las limitaciones del prototipo y los riesgos de usar IA en este caso, como errores, sesgos o privacidad de los datos.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Tipo</th><th scope="col">Riesgo o limitación</th><th scope="col">Cómo lo mitigamos</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Prototipo</th><td>Mercado Pago no está activo: falta la cuenta de la empresa</td><td>Quedó programado y documentado; mientras tanto se ofrece efectivo</td></tr>
+            <tr><th scope="row">Prototipo</th><td>No calcula costo de envío ni zonas de cobertura</td><td>Próxima versión: tabla de zonas</td></tr>
+            <tr><th scope="row">Prototipo</th><td>Los datos de la demo son de prueba</td><td>Se reemplazan al poner en marcha</td></tr>
+            <tr><th scope="row">IA: errores</th><td>El código generado puede tener errores que no se ven a simple vista</td><td>20 pruebas automáticas y revisión manual del circuito; cada cambio se revisa antes de publicarse</td></tr>
+            <tr><th scope="row">IA: errores</th><td>En el análisis, la IA puede inventar una cifra o una causa</td><td>Los números los calcula un programa sobre los datos; la IA solo interpreta</td></tr>
+            <tr><th scope="row">IA: sesgos</th><td>Concluir que una zona “pide poco” cuando tiene menos conexión o más personas mayores</td><td>Mantener el pedido por teléfono y cruzar con las ventas por mostrador</td></tr>
+            <tr><th scope="row">IA: privacidad</th><td>Subir datos personales de clientes a una herramienta de IA</td><td>Se analizan datos sin nombre, teléfono ni dirección exacta; la base protege cada fila por usuario</td></tr>
+            <tr><th scope="row">Seguridad</th><td>Que alguien manipule precios o permisos desde el navegador</td><td>Precios, roles y cambios de estado se validan en el servidor; el repartidor solo ve lo que tiene asignado</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-2-6" data-key="2-6" data-stage="2"><span class="visually-hidden">Marcar consigna 6 como revisada</span></label></li>
+  </ol>
+  <aside class="producto"><p class="caption">Producto de la etapa</p><p>Prototipo funcional publicado, capturas del funcionamiento, registro del proceso de construcción e informe breve de analítica con indicadores y análisis de ejemplo.</p></aside>
+  <div class="pager"><button type="button" class="nav-btn" data-go="etapa-1">← Etapa 1</button><button type="button" class="nav-btn primary" data-go="etapa-3">Etapa 3 →</button></div>
+</section>
+
+<!-- ============================ ETAPA 3 ============================ -->
+<section class="panel" data-panel="etapa-3" hidden aria-label="Etapa 3">
+  <p class="caption eyebrow">Etapa 3 de 5</p>
+  <h2>Justificación e implementación</h2>
+  <p class="lead">Cuando se termina la garrafa, el cliente necesita gas ese mismo día. Por qué hicimos esta app, dónde se implementa y cómo se pone en marcha en dos meses.</p>
+  <div class="stage-prog"><span class="bar"><span class="fill" data-fill="3"></span></span><span class="body-sm" data-count="3">0 de 5</span></div>
+  <h3>Consignas y respuestas</h3>
+  <ol class="items">
+    <li class="item"><span class="item-n">1</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Justifiquen por qué eligieron esta aplicación, con el problema detectado, a quién afecta y qué pasa hoy sin esta solución.</p>
+      <div class="answer">
+        <p>El gas envasado es el combustible de los hogares y comercios que no tienen gas natural por red, y en Argentina son muchas las zonas que usan GLP. Hoy el pedido se hace por teléfono o WhatsApp, en horario de oficina.</p>
+        <div class="three">
+          <div class="box"><h4>El problema</h4><p class="body-sm">Pedidos anotados a mano, domicilios incompletos, precios dichos de memoria, ningún registro de cuánto se vendió ni de qué clientes dejaron de comprar.</p></div>
+          <div class="box"><h4>A quién afecta</h4><p class="body-sm">Al cliente, que espera que lo atiendan y no sabe cuándo llega; a la administración, que pierde tiempo y comete errores; al dueño, que decide sin datos.</p></div>
+          <div class="box"><h4>Qué pasa hoy</h4><p class="body-sm">Fuera de horario el pedido se pierde o se va a la competencia, y cada error de domicilio es un viaje de reparto desperdiciado.</p></div>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-3-1" data-key="3-1" data-stage="3"><span class="visually-hidden">Marcar consigna 1 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">2</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Analicen las posibilidades de implementación según el contexto, en una empresa (rubro, área y tamaño) o como herramienta de uso individual.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <tbody>
+            <tr><th scope="row">Rubro</th><td>Comercialización, fraccionamiento y distribución de GLP</td></tr>
+            <tr><th scope="row">Áreas</th><td>Comercial (atención y ventas), Logística (reparto) y Administración (cobranza y precios)</td></tr>
+            <tr><th scope="row">Tamaño</th><td>Pyme de 15 a 30 personas, con 2 a 4 vehículos de reparto</td></tr>
+            <tr><th scope="row">Alcance inicial</th><td>Berazategui, Quilmes, Florencio Varela, Hudson y La Plata</td></tr>
+            <tr><th scope="row">Uso individual</th><td>No aplica: es una herramienta de empresa, aunque el cliente la usa desde su propio celular</td></tr>
+          </tbody>
+        </table></div>
+        <p>La misma app sirve para otras distribuidoras de GLP del país con cambios mínimos (logo, colores, productos y zonas), lo que abre el modelo de negocio de la etapa 4.</p>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-3-2" data-key="3-2" data-stage="3"><span class="visually-hidden">Marcar consigna 2 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">3</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Describan cómo se implementaría paso a paso, con los recursos necesarios, las personas involucradas y los tiempos estimados.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col" class="num">Semana</th><th scope="col">Paso</th><th scope="col">Quién</th><th scope="col">Recursos</th></tr></thead>
+          <tbody>
+            <tr><td class="num">1</td><td>Crear las cuentas de la empresa: Supabase, Netlify, dominio propio y Mercado Pago</td><td>Administración + desarrollador</td><td>Datos fiscales, tarjeta para los servicios</td></tr>
+            <tr><td class="num">2</td><td>Cargar productos, precios reales, zonas y plazo de entrega; dar de alta a los repartidores en “Permisos”</td><td>Administración</td><td>Lista de precios vigente</td></tr>
+            <tr><td class="num">3</td><td>Prueba interna: el personal hace pedidos reales entre ellos</td><td>Todo el personal</td><td>2 celulares por área</td></tr>
+            <tr><td class="num">4</td><td>Capacitación de administración y repartidores (2 encuentros de 1 hora)</td><td>Desarrollador</td><td>Guía de uso y video corto</td></tr>
+            <tr><td class="num">5 y 6</td><td>Piloto con 50 clientes frecuentes invitados por WhatsApp</td><td>Comercial</td><td>Mensaje de invitación y cupón de primera compra</td></tr>
+            <tr><td class="num">7</td><td>Ajustes con lo aprendido en el piloto</td><td>Desarrollador + Claude</td><td>Lista de mejoras del piloto</td></tr>
+            <tr><td class="num">8</td><td>Lanzamiento abierto con el plan de marketing (etapa 5)</td><td>Comercial</td><td>Piezas gráficas y video</td></tr>
+          </tbody>
+        </table></div>
+        <p><b>Tiempo total estimado:</b> 2 meses. <b>Equipo mínimo:</b> una persona de administración responsable de la app, los repartidores y un desarrollador por unas horas semanales.</p>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-3-3" data-key="3-3" data-stage="3"><span class="visually-hidden">Marcar consigna 3 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">4</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Identifiquen las barreras posibles, como resistencia al cambio, capacitación, costos o seguridad de la información, y cómo las resolverían.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Barrera</th><th scope="col">Cómo la resolvemos</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Clientes mayores o poco digitales</th><td>Se mantienen el teléfono y WhatsApp; el personal carga esos pedidos en el mismo panel</td></tr>
+            <tr><th scope="row">Resistencia del personal</th><td>Mostrar que les ahorra tiempo; capacitación corta; el panel funciona en el celular</td></tr>
+            <tr><th scope="row">Repartidores sin experiencia con apps</th><td>“Mis entregas” muestra solo sus pedidos, con botones grandes y dos acciones: “En camino” y “Entregado”</td></tr>
+            <tr><th scope="row">Costos</th><td>Los servicios elegidos tienen planes gratuitos para empezar; el costo crece solo si crecen los pedidos</td></tr>
+            <tr><th scope="row">Seguridad de la información</th><td>Contraseñas cifradas, permisos por rol validados en el servidor, cada cliente ve solo sus datos y solo un admin cambia roles</td></tr>
+            <tr><th scope="row">Desconfianza en el pago online</th><td>Efectivo contra entrega siempre disponible; Mercado Pago es una marca conocida</td></tr>
+            <tr><th scope="row">Plazo de 2 horas que no siempre se cumple</th><td>El plazo es configurable y se muestra como estimado (ver análisis de la etapa 2)</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-3-4" data-key="3-4" data-stage="3"><span class="visually-hidden">Marcar consigna 4 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">5</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Estimen el beneficio esperado, por ejemplo en tiempo ahorrado, costos reducidos, calidad o experiencia del usuario.</p>
+      <div class="answer">
+        <p class="note">Estimaciones sobre el escenario simulado de 11 pedidos por día; son supuestos a validar en el piloto.</p>
+        <div class="stat-row">
+          <div class="stat"><span class="caption muted">Tiempo de administración</span><strong>≈ 25 h/mes</strong><span class="body-sm">5 min menos por pedido × 11 pedidos × 30 días</span></div>
+          <div class="stat"><span class="caption muted">Ventas fuera de horario</span><strong>31 %</strong><span class="body-sm">314 de 1.005 pedidos entre las 18 y las 22 h</span></div>
+          <div class="stat"><span class="caption muted">Errores de precio</span><strong>0</strong><span class="body-sm">El sistema calcula y congela el precio de cada pedido</span></div>
+          <div class="stat"><span class="caption muted">Tiempo para pedir</span><strong>&lt; 2 min</strong><span class="body-sm">Recorrido de 5 pantallas con confirmación por correo</span></div>
+        </div>
+        <ul class="ul">
+          <li><b>Menos viajes perdidos:</b> domicilio con mapa y referencias, guardado una sola vez.</li>
+          <li><b>Menos llamadas de “¿dónde está mi pedido?”:</b> el cliente recibe un correo en cada cambio de estado y ve el camión en el seguimiento.</li>
+          <li><b>Decisiones con datos:</b> indicadores del panel más el análisis semanal con IA.</li>
+        </ul>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-3-5" data-key="3-5" data-stage="3"><span class="visually-hidden">Marcar consigna 5 como revisada</span></label></li>
+  </ol>
+  <aside class="producto"><p class="caption">Producto de la etapa</p><p>Informe de justificación e implementación, con el plan de puesta en marcha de 8 semanas y el beneficio esperado.</p></aside>
+  <div class="pager"><button type="button" class="nav-btn" data-go="etapa-2">← Etapa 2</button><button type="button" class="nav-btn primary" data-go="etapa-4">Etapa 4 →</button></div>
+</section>
+
+<!-- ============================ ETAPA 4 ============================ -->
+<section class="panel" data-panel="etapa-4" hidden aria-label="Etapa 4">
+  <p class="caption eyebrow">Etapa 4 de 5</p>
+  <h2>Modelo de negocio</h2>
+  <p class="lead">La app nace para Amarilla Gas, pero genera valor de dos formas: como canal de venta propio y como producto que se vende a otras distribuidoras de GLP con su propia marca (marca blanca).</p>
+  <div class="stage-prog"><span class="bar"><span class="fill" data-fill="4"></span></span><span class="body-sm" data-count="4">0 de 5</span></div>
+  <h3>Consignas y respuestas</h3>
+  <ol class="items">
+    <li class="item"><span class="item-n">1</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Completen un lienzo de modelo de negocio (Business Model Canvas) para la aplicación.</p>
+      <div class="answer">
+        <div class="bmc">
+          <div style="grid-area:soc"><span class="caption">Socios clave</span><p>Supabase y Netlify (infraestructura), Mercado Pago (cobros), Anthropic con Claude (IA), cámaras de distribuidores de GLP</p></div>
+          <div style="grid-area:act"><span class="caption">Actividades clave</span><p>Mantener y mejorar la app con IA, configurar cada distribuidora, dar soporte, generar informes con IA</p></div>
+          <div style="grid-area:rec"><span class="caption">Recursos clave</span><p>El código, la base en Supabase, las herramientas de IA, el conocimiento del rubro GLP y el caso Amarilla Gas</p></div>
+          <div class="val" style="grid-area:val"><span class="caption">Propuesta de valor</span><p><b>Distribuidora:</b> vender las 24 horas, cero errores de precio, reparto ordenado con repartidores asignados y números claros, sin comisión por pedido.</p><p><b>Cliente final:</b> pedir gas en 2 minutos desde el celular y saber cuándo llega.</p></div>
+          <div style="grid-area:rel"><span class="caption">Relación con clientes</span><p>Puesta en marcha acompañada, soporte por WhatsApp, informe mensual. Al cliente final: correos por estado, seguimiento y “Volver a comprar”</p></div>
+          <div style="grid-area:can"><span class="caption">Canales</span><p>Venta directa, cámaras del sector, demo con el caso Amarilla Gas, LinkedIn, ferias. Cliente final: web de cada distribuidora, WhatsApp, redes, folleto con QR en cada garrafa</p></div>
+          <div style="grid-area:seg"><span class="caption">Segmentos</span><p>Distribuidoras pymes de GLP con reparto propio (quien paga). Hogares y comercios sin gas natural (quien compra el gas)</p></div>
+          <div style="grid-area:cos"><span class="caption">Estructura de costos</span><p>Infraestructura en la nube, suscripción de IA, comisiones de cobro, horas de desarrollo y soporte, marketing</p></div>
+          <div style="grid-area:ing"><span class="caption">Fuentes de ingreso</span><p>Suscripción mensual por distribuidora (3 planes) + pago único de puesta en marcha</p></div>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-4-1" data-key="4-1" data-stage="4"><span class="visually-hidden">Marcar consigna 1 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">2</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Definan el modelo de ingresos y justifiquen la elección.</p>
+      <div class="answer">
+        <p><b>Suscripción mensual por distribuidora, más un pago único de puesta en marcha.</b></p>
+        <ul class="ul">
+          <li>La suscripción da un ingreso previsible y es fácil de entender para una pyme, como pagar el sistema de facturación.</li>
+          <li>Descartamos cobrar comisión por pedido: el margen del GLP es bajo y la distribuidora ya paga la comisión de Mercado Pago.</li>
+          <li>Descartamos una versión gratuita con funciones pagas: cada distribuidora necesita configuración y soporte desde el primer día.</li>
+          <li>La puesta en marcha cubre la carga de marca, productos, zonas y repartidores, y la capacitación.</li>
+        </ul>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-4-2" data-key="4-2" data-stage="4"><span class="visually-hidden">Marcar consigna 2 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">3</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Propongan una estructura de precios con al menos dos planes o niveles.</p>
+      <div class="answer">
+        <div class="three">
+          <div class="box"><span class="caption muted">Distribuidora chica · hasta 300 pedidos/mes</span><h4>Básico</h4><p style="font-family:var(--font-display);font-size:26px;line-height:32px;font-weight:800">$59.000<span class="body-sm muted"> /mes</span></p><p class="body-sm">Tienda con su marca, efectivo contra entrega, correos de confirmación y de estado, panel, repartidores e indicadores.</p></div>
+          <div class="box" style="border-color:var(--brand-400);background:var(--brand-100)"><span class="caption muted">Hasta 1.500 pedidos/mes</span><h4>Profesional</h4><p style="font-family:var(--font-display);font-size:26px;line-height:32px;font-weight:800">$129.000<span class="body-sm muted"> /mes</span></p><p class="body-sm">Todo lo anterior + Mercado Pago, dominio propio e informe semanal con IA.</p></div>
+          <div class="box"><span class="caption muted">Varias sucursales o zonas</span><h4>Red</h4><p style="font-family:var(--font-display);font-size:26px;line-height:32px;font-weight:800">$249.000<span class="body-sm muted"> /mes</span></p><p class="body-sm">Todo lo anterior + varias sucursales, asistente de pedidos con IA y soporte prioritario.</p></div>
+        </div>
+        <p class="note">Precios finales en pesos argentinos, propuesta a validar con 3 o 4 distribuidoras. Puesta en marcha: $150.000 por única vez (bonificada si se contrata un año). Para Amarilla Gas el uso es interno y su “precio” es el costo operativo del punto 4.</p>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-4-3" data-key="4-3" data-stage="4"><span class="visually-hidden">Marcar consigna 3 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">4</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Estimen los costos principales de operar la aplicación, incluyendo herramientas de IA, infraestructura y soporte.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Concepto</th><th scope="col">Servicio</th><th scope="col" class="num">Costo mensual aprox.</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Base de datos, usuarios y funciones</th><td>Supabase (gratuito para empezar; plan Pro US$ 25)</td><td class="num">$0 a $36.000</td></tr>
+            <tr><th scope="row">Publicación de la web</th><td>Netlify (plan gratuito suficiente al inicio)</td><td class="num">$0</td></tr>
+            <tr><th scope="row">Dominio .com.ar</th><td>NIC Argentina, pago anual prorrateado</td><td class="num">Menos de $2.000</td></tr>
+            <tr><th scope="row">Correos</th><td>Gmail (gratuito, con límite diario) o un servicio de correo transaccional</td><td class="num">$0 a $30.000</td></tr>
+            <tr><th scope="row">IA para desarrollo y análisis</th><td>Claude, plan Pro (unos US$ 20)</td><td class="num">≈ $29.000</td></tr>
+            <tr><th scope="row">Cobros</th><td>Mercado Pago, comisión según plazo de acreditación</td><td class="num">% de cada venta</td></tr>
+            <tr><th scope="row">Soporte y mantenimiento</th><td>Desarrollador, unas 8 horas por mes</td><td class="num todo">Según valor hora</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note">Valores aproximados a noviembre de 2026, con US$ 1 = $1.450. Hay que verificarlos antes de presentar porque cambian seguido. Con los planes gratuitos, Amarilla Gas arranca con un costo fijo cercano a $30.000 por mes más el soporte.</p>
+        <div class="chart-box">
+          <h4>Calculadora: la app como producto</h4>
+          <div class="calc">
+            <label for="calc-n">Distribuidoras suscriptas: <span id="calc-n-out">10</span><input type="range" id="calc-n" min="1" max="40" value="10"></label>
+            <label for="calc-plan">Plan<select id="calc-plan"><option value="59000">Básico · $59.000</option><option value="129000" selected>Profesional · $129.000</option><option value="249000">Red · $249.000</option></select></label>
+            <div class="calc-out"><span class="caption muted">Ingreso mensual</span><strong id="calc-in">$1.290.000</strong></div>
+            <div class="calc-out"><span class="caption muted">Infraestructura e IA (≈ $30.000 por distribuidora)</span><strong id="calc-cost">$300.000</strong></div>
+          </div>
+          <p class="body-sm">Margen antes de soporte: <b id="calc-margin">$990.000</b> por mes. Supuesto del informe: 10 distribuidoras en el plan Profesional.</p>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-4-4" data-key="4-4" data-stage="4"><span class="visually-hidden">Marcar consigna 4 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">5</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Identifiquen a la competencia o a las alternativas existentes y expliquen en qué se diferencia su propuesta.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Alternativa</th><th scope="col">Qué ofrece</th><th scope="col">En qué nos diferenciamos</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Teléfono y WhatsApp</th><td>Es lo que se usa hoy; gratis y conocido</td><td>Funciona fuera de horario, sin errores de precio, con registro e indicadores</td></tr>
+            <tr><th scope="row">WhatsApp Business con catálogo</th><td>Catálogo simple y mensajes automáticos</td><td>No calcula envase + carga ni tiene estados de entrega, repartidores ni panel</td></tr>
+            <tr><th scope="row">Tiendas online genéricas (por ejemplo, Tiendanube)</th><td>Tienda rápida de armar</td><td>Pensadas para envíos por correo, no para reparto propio en 2 horas con cobro en efectivo y canje de envase</td></tr>
+            <tr><th scope="row">Apps de delivery (por ejemplo, PedidosYa)</th><td>Mucho tráfico de usuarios</td><td>Cobran una comisión alta por pedido y el cliente queda del lado de la app, no de la distribuidora</td></tr>
+            <tr><th scope="row">Sistemas de gestión a medida</th><td>Control administrativo completo</td><td>Caros y lentos de implementar; no suelen incluir la tienda para el cliente</td></tr>
+          </tbody>
+        </table></div>
+        <p>Es la única propuesta de la tabla hecha específicamente para GLP: entiende “envase con o sin carga”, el canje del envase vacío (incluida la promo de chapa por plástica), el cobro contra entrega y el reparto propio.</p>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-4-5" data-key="4-5" data-stage="4"><span class="visually-hidden">Marcar consigna 5 como revisada</span></label></li>
+  </ol>
+  <aside class="producto"><p class="caption">Producto de la etapa</p><p>Lienzo de modelo de negocio completo, con el modelo de ingresos, los precios propuestos, los costos y el análisis de competencia. Ampliado en la propuesta comercial (propuesta-comercial-amarilla-gas.docx).</p></aside>
+  <div class="pager"><button type="button" class="nav-btn" data-go="etapa-3">← Etapa 3</button><button type="button" class="nav-btn primary" data-go="etapa-5">Etapa 5 →</button></div>
+</section>
+
+<!-- ============================ ETAPA 5 ============================ -->
+<section class="panel" data-panel="etapa-5" hidden aria-label="Etapa 5">
+  <p class="caption eyebrow">Etapa 5 de 5</p>
+  <h2>Comercialización, marketing y piezas audiovisuales</h2>
+  <p class="lead">Cómo salimos al mercado en todo el país, con qué mensaje y con qué piezas. Todas se hicieron con IA, usando las capturas reales de la app y la identidad de la marca.</p>
+  <div class="stage-prog"><span class="bar"><span class="fill" data-fill="5"></span></span><span class="body-sm" data-count="5">0 de 6</span></div>
+  <h3>Consignas y respuestas</h3>
+  <ol class="items">
+    <li class="item"><span class="item-n">1</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Definan el público objetivo y el mensaje central, con una propuesta de valor expresada en una sola frase.</p>
+      <div class="answer">
+        <div class="two">
+          <div class="box"><h4>Público principal</h4><p class="body-sm">Hogares de todo el país sin gas natural, de 25 a 60 años, que ya compran garrafas y usan el celular para todo.</p></div>
+          <div class="box"><h4>Público secundario</h4><p class="body-sm">Comercios gastronómicos chicos (rotiserías, panaderías, food trucks) que usan tubos de 45 kg todas las semanas.</p></div>
+        </div>
+        <div class="producto" style="background:var(--brand);color:var(--on-brand)"><p class="caption" style="color:var(--on-brand)">Propuesta de valor en una frase</p><p style="font-family:var(--font-display);font-weight:800;font-size:24px;line-height:32px">Pedí tu gas en dos minutos desde el celular y recibilo en tu casa en el día.</p><p>Eslogan: <b>Tu gas, a un toque.</b></p></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-5-1" data-key="5-1" data-stage="5"><span class="visually-hidden">Marcar consigna 1 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">2</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Diseñen una estrategia de marketing que incluya el posicionamiento, los canales elegidos y la secuencia de acciones para el lanzamiento.</p>
+      <div class="answer">
+        <p><b>Posicionamiento:</b> la forma más fácil y confiable de pedir gas envasado en todo el país, de una empresa con reparto propio. Tres ideas: <b>rapidez</b> (2 horas estimadas), <b>confianza</b> (envases certificados, precio claro, aviso en cada paso) y <b>comodidad</b> (sin llamar, a cualquier hora).</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Canal</th><th scope="col">Para qué</th><th scope="col">Acción concreta</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Folleto con QR en cada entrega</th><td>Pasar a los clientes del teléfono a la app</td><td>El repartidor deja el folleto al entregar</td></tr>
+            <tr><th scope="row">WhatsApp (lista de clientes)</th><td>Avisar a los clientes frecuentes</td><td>Mensaje de lanzamiento con el enlace y beneficio de primera compra</td></tr>
+            <tr><th scope="row">Instagram y Facebook</th><td>Darse a conocer en la zona</td><td>Publicaciones, historias y anuncios segmentados por localidad</td></tr>
+            <tr><th scope="row">Correo electrónico</th><td>Fidelizar</td><td>Correos de cada pedido + recordatorio de recarga a los 30 días</td></tr>
+            <tr><th scope="row">Promo de canje en la app</th><td>Motivar la primera compra</td><td>Canje de garrafa de chapa por plástica, visible en la bienvenida</td></tr>
+            <tr><th scope="row">Alianzas locales</th><td>Llegar a comercios</td><td>Almacenes y ferreterías del barrio dejan folletos</td></tr>
+            <tr><th scope="row">Perfil de empresa en Google</th><td>Aparecer cuando buscan “gas envasado cerca”</td><td>Perfil con el enlace de la app y fotos</td></tr>
+          </tbody>
+        </table></div>
+        <div class="tl">
+          <div class="tl-row"><div class="tl-date">Sem. −2<small>Preparación</small></div><div class="tl-body"><p>Perfil de Google, folletos impresos y piezas listas.</p></div></div>
+          <div class="tl-row"><div class="tl-date">Sem. −1<small>Expectativa</small></div><div class="tl-body"><p>Historias “Se viene algo que te va a ahorrar llamadas”.</p></div></div>
+          <div class="tl-row"><div class="tl-date">Sem. 1<small>Lanzamiento</small></div><div class="tl-body"><p>Video en redes, mensaje de WhatsApp a clientes y folleto en cada entrega.</p></div></div>
+          <div class="tl-row"><div class="tl-date">Sem. 2–4<small>Sostener</small></div><div class="tl-body"><p>Contenidos de uso, testimonios del piloto y anuncios pagos solo en las localidades con más pedidos.</p></div></div>
+        </div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-5-2" data-key="5-2" data-stage="5"><span class="visually-hidden">Marcar consigna 2 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">3</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Armen un plan de contenidos para las primeras cuatro semanas, indicando qué se publica, dónde y con qué objetivo.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col" class="num">Sem.</th><th scope="col">Qué se publica</th><th scope="col">Dónde</th><th scope="col">Objetivo</th></tr></thead>
+          <tbody>
+            <tr><td class="num">1</td><td>Video y Pieza 1: “Pasate de chapa a plástico”</td><td>Instagram, Facebook y WhatsApp</td><td>Impulsar el canje a garrafa plástica</td></tr>
+            <tr><td class="num">2</td><td>Pieza 2: “Revolucioná tu manera de pedir gas”</td><td>Instagram, Facebook y folleto con QR</td><td>Presentar el envase plástico y llevar a la app</td></tr>
+            <tr><td class="num">1</td><td>Mensaje con enlace y beneficio de primera compra</td><td>WhatsApp a clientes actuales</td><td>Primeras compras</td></tr>
+            <tr><td class="num">2</td><td>Carrusel “¿Carga o envase nuevo? Te explicamos”</td><td>Instagram</td><td>Resolver dudas frecuentes</td></tr>
+            <tr><td class="num">3</td><td>Testimonio de un cliente del piloto</td><td>Instagram y Facebook</td><td>Generar confianza</td></tr>
+            <tr><td class="num">3</td><td>Consejos de seguridad con la garrafa</td><td>Instagram y Facebook</td><td>Posicionar a la empresa como experta</td></tr>
+            <tr><td class="num">4</td><td>Recordatorio “¿Te queda poco gas?”</td><td>Correo y WhatsApp</td><td>Recompra</td></tr>
+            <tr><td class="num">4</td><td>Oferta para comercios: tubo de 45 kg</td><td>Anuncio pago por localidad</td><td>Captar el público secundario</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-5-3" data-key="5-3" data-stage="5"><span class="visually-hidden">Marcar consigna 3 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">4</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Establezcan cómo medirían los resultados de la estrategia, con indicadores como alcance, interacción, registros y conversiones.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Indicador</th><th scope="col">Qué mide</th><th scope="col">De dónde sale</th><th scope="col" class="num">Meta 1.er mes</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Alcance</th><td>Personas que vieron las publicaciones</td><td>Estadísticas de Instagram y Facebook</td><td class="num">15.000</td></tr>
+            <tr><th scope="row">Interacción</th><td>Me gusta, comentarios, guardados y compartidos ÷ alcance</td><td>Estadísticas de Instagram y Facebook</td><td class="num">4 %</td></tr>
+            <tr><th scope="row">Clics al enlace</th><td>Personas que entraron a la app desde redes o WhatsApp</td><td>Enlaces con etiqueta de campaña</td><td class="num">1.200</td></tr>
+            <tr><th scope="row">Registros</th><td>Cuentas nuevas creadas</td><td>Panel de la app (clientes)</td><td class="num">250</td></tr>
+            <tr><th scope="row">Conversión</th><td>Registrados que hicieron al menos un pedido</td><td>Panel de la app</td><td class="num">50 %</td></tr>
+            <tr><th scope="row">Recompra</th><td>Clientes con segundo pedido en 30 días</td><td>Panel de la app</td><td class="num">30 %</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-5-4" data-key="5-4" data-stage="5"><span class="visually-hidden">Marcar consigna 4 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">5</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Produzcan piezas audiovisuales: un video de 30 a 90 segundos, dos piezas gráficas y un guion o storyboard que respalde el video.</p>
+      <div class="answer">
+        <div class="media-row">
+          <figure><video class="shot" src="img/video-canje.mp4" controls muted playsinline preload="metadata" poster="img/pieza-3-canje.jpg"></video><figcaption><b>Video: promo de canje</b> · 10 s, vertical 720 × 1280, sin audio</figcaption></figure>
+          <figure><img class="shot" src="img/pieza-3-canje.jpg" alt="Pieza 1: Pasate de chapa a plástico, 12 cuotas sin interés" loading="lazy"><figcaption><b>Pieza 1: “Pasate de chapa a plástico”</b> · promo de canje en 12 cuotas sin interés, con el link de la app</figcaption></figure>
+          <figure><img class="shot" src="img/pieza-4-revoluciona.jpg" alt="Pieza 2: Revolucioná tu manera de pedir gas" loading="lazy"><figcaption><b>Pieza 2: “Revolucioná tu manera de pedir gas”</b> · envase plástico de 10 kg, beneficios de la app, precios y QR</figcaption></figure>
+        </div>
+        <h4>Guion y storyboard del video (45 segundos)</h4>
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Escena</th><th scope="col" class="num">Tiempo</th><th scope="col">Imagen</th><th scope="col">Texto en pantalla</th><th scope="col">Voz en off sugerida</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1 · El problema</th><td class="num">0–6 s</td><td>Fondo oscuro, garrafa amarilla</td><td>¿Se te terminó el gas un domingo a la noche?</td><td>“¿Te quedó la garrafa vacía justo cuando no atiende nadie?”</td></tr>
+            <tr><th scope="row">2 · La solución</th><td class="num">6–12 s</td><td>Bienvenida en un celular</td><td>Pedí tu gas desde el celular</td><td>“Ahora pedís tu gas desde el celular, a cualquier hora.”</td></tr>
+            <tr><th scope="row">3 · Catálogo</th><td class="num">12–20 s</td><td>Captura del catálogo</td><td>Carga o envase nuevo. El precio se calcula solo</td><td>“Elegí la carga o un envase nuevo. El precio aparece al instante.”</td></tr>
+            <tr><th scope="row">4 · Pago</th><td class="num">20–28 s</td><td>Captura de confirmar pedido</td><td>Pagá en efectivo al recibir o con Mercado Pago</td><td>“Pagás en efectivo cuando llega, o con Mercado Pago.”</td></tr>
+            <tr><th scope="row">5 · Confirmación</th><td class="num">28–36 s</td><td>Confirmación y correo</td><td>Lo recibís en tu casa en el día</td><td>“Te llega la confirmación por correo y lo recibís en tu casa.”</td></tr>
+            <tr><th scope="row">6 · Cierre</th><td class="num">36–45 s</td><td>Logo sobre fondo amarillo y enlace</td><td>Amarilla Gas · Tu gas, a un toque</td><td>“Amarilla Gas. Tu gas, a un toque.”</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note">El video entregado tiene los textos en pantalla y no tiene voz. Para sumarla, se puede grabar con el celular leyendo la última columna y unirla en CapCut o en el editor de Instagram.</p>
+        <figure><img class="shot" src="img/logo-comparacion.jpg" alt="Comparación de las tres propuestas de logo" loading="lazy"><figcaption><b>Identidad:</b> se compararon tres propuestas de logo hechas con IA; elegimos la garrafa con llama, que hoy está en la app (barra superior, bienvenida animada, ingreso, favicon e íconos).</figcaption></figure>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-5-5" data-key="5-5" data-stage="5"><span class="visually-hidden">Marcar consigna 5 como revisada</span></label></li>
+
+    <li class="item"><span class="item-n">6</span><div class="item-body">
+      <p class="consigna"><b>Consigna.</b> Documenten qué herramientas y prompts utilizaron para crear cada pieza.</p>
+      <div class="answer">
+        <div class="table-wrap"><table>
+          <thead><tr><th scope="col">Pieza</th><th scope="col">Herramientas</th><th scope="col">Prompt principal (resumido)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Estrategia, plan de contenidos e indicadores</th><td>Claude</td><td>“Leé la consigna del trabajo práctico y armá todo lo que pide en función de la app que creamos juntos”</td></tr>
+            <tr><th scope="row">Guion y storyboard</th><td>Claude</td><td>Guion de 45 segundos en 6 escenas, con el problema, la solución y el cierre con eslogan, usando las capturas reales de la app</td></tr>
+            <tr><th scope="row">Piezas gráficas y video</th><td>Gemini (generación de imágenes y video)</td><td>Afiches verticales con el logo, la garrafa plástica, la app en el celular y el link de acceso; video corto de la promo de canje</td></tr>
+            <tr><th scope="row">Logo</th><td>Claude (dibujo vectorial en SVG)</td><td>Tres propuestas con garrafa, llama y la letra A; versión para fondo amarillo, fondo oscuro, ícono y animación para la bienvenida</td></tr>
+            <tr><th scope="row" class="todo">Otras herramientas</th><td class="todo">A completar si usan Gemini para una imagen o CapCut para la voz</td><td class="todo">—</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div><label class="item-chk"><input type="checkbox" class="chk" id="c-5-6" data-key="5-6" data-stage="5"><span class="visually-hidden">Marcar consigna 6 como revisada</span></label></li>
+  </ol>
+  <aside class="producto"><p class="caption">Producto de la etapa</p><p>Estrategia de marketing y plan de contenidos, más las piezas audiovisuales terminadas: un video, dos piezas gráficas, guion con storyboard y logo nuevo.</p></aside>
+  <div class="pager"><button type="button" class="nav-btn" data-go="etapa-4">← Etapa 4</button><button type="button" class="nav-btn primary" data-go="registro-ia">Registro del proceso con IA →</button></div>
+</section>
+
+<!-- ============================ REGISTRO IA ============================ -->
+<section class="panel" data-panel="registro-ia" hidden aria-label="Registro del proceso con IA">
+  <p class="caption eyebrow">Uso crítico y documentación de la IA</p>
+  <h2>Registro del proceso con IA</h2>
+  <p class="lead">Todo el trabajo se hizo en un proyecto de Claude con varias conversaciones en paralelo, una por tema, y cada cambio de la app se publicó en GitHub después de revisarlo.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Etapa</th><th scope="col">Herramienta</th><th scope="col">Prompt clave (resumido)</th><th scope="col">Qué devolvió</th><th scope="col">Iteración o ajuste</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1 · Diseño</th><td class="todo">ChatGPT o Claude: completar</td><td>Ayuda para escribir el requerimiento completo de la app</td><td>Un prompt de 16 apartados: pantallas, precios, pagos, panel, base de datos y seguridad</td><td>Se fijó que el envase de 45 kg cuesta $368.000 vacío y que el plazo de 2 horas es estimado</td></tr>
+      <tr><th scope="row">1 · Diseño</th><td>Claude</td><td>“Quiero desarrollar una aplicación web responsive, Mobile First, para una empresa argentina de GLP… No quiero solamente una maqueta visual” + el flyer</td><td>Preguntas de arranque y propuesta de base de datos</td><td>Elegimos Supabase frente a Firebase</td></tr>
+      <tr><th scope="row">2 · Desarrollo</th><td>Claude Code</td><td>El mismo requerimiento, módulo por módulo</td><td>La app completa: tablas, permisos por rol, pantallas del cliente y del panel, datos de prueba</td><td>Pruebas automáticas; se corrigió hasta que pasaron todas</td></tr>
+      <tr><th scope="row">2 · Desarrollo</th><td>Claude</td><td>“¿Podés crear vos el repositorio? y avanzá con el proyecto”</td><td>No tenía permiso para crear repositorios; explicó cómo hacerlo</td><td>Se creó a mano y se subió el código</td></tr>
+      <tr><th scope="row">2 · Desarrollo</th><td>Claude</td><td>Publicar la app y enviar correos</td><td>Guía de Supabase, Netlify y correo</td><td>El correo pasó a Gmail; Mercado Pago quedó sin credenciales</td></tr>
+      <tr><th scope="row">2 · Mejoras</th><td>Claude</td><td>Que el cliente pueda cancelar y reciba un aviso en cada estado; que el negocio reciba un aviso por pedido nuevo o cancelado</td><td>Función de cancelación en la base, correos por estado sin repetir, avisos internos</td><td>Se probó que no se pueda cancelar un pedido ya en preparación</td></tr>
+      <tr><th scope="row">2 · Mejoras</th><td>Claude</td><td>Perfil de repartidor y gestión de permisos de perfiles</td><td>Rol repartidor, “Mis entregas”, asignación desde el panel, camión en el seguimiento</td><td>Solo un admin cambia roles; cada perfil entra a su propia pantalla de inicio</td></tr>
+      <tr><th scope="row">2 · Analítica</th><td>Claude</td><td>Generar 3 meses de pedidos simulados y analizarlos</td><td>Archivo con 1.005 pedidos y los indicadores</td><td>Los números los calculó un programa; la IA solo interpretó</td></tr>
+      <tr><th scope="row">5 · Marca</th><td>Claude</td><td>Rediseñar el logo y la bienvenida con una promo de canje</td><td>Tres logos en SVG, bienvenida animada, banner de canje</td><td>Elegimos la garrafa con llama y se aplicó en toda la app</td></tr>
+      <tr><th scope="row">3, 4 y 5</th><td>Claude</td><td>“Abrí el link de la consigna y armame todos los pasos que me pide en función de la app que creamos juntos”</td><td>Este informe, las piezas gráficas, el video y la propuesta comercial</td><td class="todo">Completar con los cambios que haga el grupo al revisar</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Reflexión sobre límites y riesgos</h3>
+  <div class="stage-grid">
+    <div class="box"><h4>La IA acelera, pero no decide sola</h4><p class="body-sm">Hubo decisiones de negocio que la IA no podía saber: el precio real del envase de 45 kg, qué base de datos usar y no prometer un plazo fijo.</p></div>
+    <div class="box"><h4>No todo lo que dice que hizo está hecho</h4><p class="body-sm">Por eso pedimos pruebas automáticas y probamos el circuito completo a mano, también con el perfil repartidor.</p></div>
+    <div class="box"><h4>Con credenciales reales, se detiene</h4><p class="body-sm">Mercado Pago necesita la cuenta de la empresa; la IA lo dejó preparado en lugar de simular un pago.</p></div>
+    <div class="box"><h4>Los precios de mercado cambian</h4><p class="body-sm">Las cifras de la etapa 4 son aproximadas y hay que verificarlas antes de presentar.</p></div>
+    <div class="box"><h4>Datos personales</h4><p class="body-sm">Para analizar con IA se usan datos sin nombre ni dirección exacta.</p></div>
+  </div>
+  <div class="pager"><button type="button" class="nav-btn" data-go="etapa-5">← Etapa 5</button><button type="button" class="nav-btn primary" data-go="evaluacion">Autoevaluación →</button></div>
+</section>
+
+<!-- ============================ EVALUACIÓN ============================ -->
+<section class="panel" data-panel="evaluacion" hidden aria-label="Autoevaluación">
+  <p class="caption eyebrow">Evaluación</p>
+  <h2>Autoevaluación con la rúbrica</h2>
+  <p class="lead">El trabajo se evalúa sobre 100 puntos. Para cada criterio indicamos dónde se responde y qué le queda pendiente al grupo.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col">Criterio</th><th scope="col">Dónde se responde</th><th scope="col">Pendiente del grupo</th><th scope="col" class="num">Puntos</th><th scope="col" class="num">Autoevaluación</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Maquetado o MVP (3 de diciembre)</th><td>App publicada + presentación</td><td>Ensayar la demo</td><td class="num">10</td><td class="num"><label class="visually-hidden" for="r-0">Puntos en Maquetado o MVP</label><input type="number" class="score" id="r-0" min="0" max="10" step="1" inputmode="numeric" placeholder="0" data-max="10"></td></tr>
+      <tr><th scope="row">Diseño y arquitectura</th><td>Etapa 1</td><td>Confirmar qué herramientas usaron</td><td class="num">15</td><td class="num"><label class="visually-hidden" for="r-1">Puntos en Diseño y arquitectura</label><input type="number" class="score" id="r-1" min="0" max="15" step="1" inputmode="numeric" placeholder="0" data-max="15"></td></tr>
+      <tr><th scope="row">Prototipo y analítica de datos</th><td>Etapa 2</td><td>Ninguno</td><td class="num">20</td><td class="num"><label class="visually-hidden" for="r-2">Puntos en Prototipo y analítica</label><input type="number" class="score" id="r-2" min="0" max="20" step="1" inputmode="numeric" placeholder="0" data-max="20"></td></tr>
+      <tr><th scope="row">Justificación e implementación</th><td>Etapa 3</td><td>Ninguno</td><td class="num">15</td><td class="num"><label class="visually-hidden" for="r-3">Puntos en Justificación e implementación</label><input type="number" class="score" id="r-3" min="0" max="15" step="1" inputmode="numeric" placeholder="0" data-max="15"></td></tr>
+      <tr><th scope="row">Modelo de negocio</th><td>Etapa 4</td><td>Verificar costos y valor hora</td><td class="num">15</td><td class="num"><label class="visually-hidden" for="r-4">Puntos en Modelo de negocio</label><input type="number" class="score" id="r-4" min="0" max="15" step="1" inputmode="numeric" placeholder="0" data-max="15"></td></tr>
+      <tr><th scope="row">Comercialización y piezas audiovisuales</th><td>Etapa 5</td><td>Opcional: sumar voz al video</td><td class="num">15</td><td class="num"><label class="visually-hidden" for="r-5">Puntos en Comercialización y piezas</label><input type="number" class="score" id="r-5" min="0" max="15" step="1" inputmode="numeric" placeholder="0" data-max="15"></td></tr>
+      <tr><th scope="row">Uso crítico y documentación de la IA</th><td>Registro IA</td><td>Completar la primera fila</td><td class="num">5</td><td class="num"><label class="visually-hidden" for="r-6">Puntos en Uso crítico de la IA</label><input type="number" class="score" id="r-6" min="0" max="5" step="1" inputmode="numeric" placeholder="0" data-max="5"></td></tr>
+      <tr><th scope="row">Presentación y trabajo en equipo</th><td>Presentación</td><td>Repartir las diapositivas entre integrantes</td><td class="num">5</td><td class="num"><label class="visually-hidden" for="r-7">Puntos en Presentación</label><input type="number" class="score" id="r-7" min="0" max="5" step="1" inputmode="numeric" placeholder="0" data-max="5"></td></tr>
+    </tbody>
+    <tfoot><tr><th scope="row" colspan="3">Total</th><td class="num">100</td><td class="num"><span id="score-total">0</span></td></tr></tfoot>
+  </table></div>
+  <p class="note">La columna de autoevaluación sirve para que el grupo estime su puntaje antes de entregar. No se guarda ni se envía.</p>
+  <h3>Anexos</h3>
+  <ul class="ul">
+    <li>Prototipo publicado y código fuente (enlaces en el resumen).</li>
+    <li>Datos simulados: <a href="img/datos-simulados-pedidos.csv">datos-simulados-pedidos.csv</a> (1.005 pedidos, septiembre a noviembre de 2026).</li>
+    <li>Capturas de la app, piezas gráficas, video y logo: carpeta del proyecto <b>amarilla-gas</b>.</li>
+    <li>Propuesta comercial: propuesta-comercial-amarilla-gas.docx.</li>
+  </ul>
+  <div class="pager"><button type="button" class="nav-btn" data-go="registro-ia">← Registro IA</button><button type="button" class="nav-btn primary" data-go="resumen">Volver al resumen</button></div>
+</section>
+
+</div></main>
+
+<footer><div class="wrap">
+  <img src="img/logo-oscuro.svg" alt="Amarilla Gas" width="170" height="24">
+  <p class="caption">Tu gas, a un toque · Trabajo práctico de integración · Diplomatura en Inteligencia Artificial Práctica · UB Educación Continua</p>
+</div></footer>
+
+<script>
+(function () {
+  var KEY = "amarilla-gas-informe-avance";
+  var panels = [].slice.call(document.querySelectorAll("[data-panel]"));
+  var tabs = [].slice.call(document.querySelectorAll(".tab"));
+  var ids = panels.map(function (p) { return p.getAttribute("data-panel"); });
+  var tabsBar = document.querySelector(".tabs-bar");
+  function show(id, fromHash) {
+    if (ids.indexOf(id) < 0) id = "resumen";
+    panels.forEach(function (p) { p.hidden = p.getAttribute("data-panel") !== id; });
+    tabs.forEach(function (t) {
+      var on = t.getAttribute("data-target") === id;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      if (on && t.scrollIntoView) { try { t.scrollIntoView({ inline: "center", block: "nearest" }); } catch (e) {} }
+    });
+    if (!fromHash) {
+      try { history.replaceState(null, "", "#" + id); } catch (e) {}
+      var top = tabsBar.getBoundingClientRect().top + window.pageYOffset;
+      if (window.pageYOffset > top) window.scrollTo(0, top);
+    }
+    if (id === "etapa-2") drawChart();
+  }
+  tabs.forEach(function (t) { t.addEventListener("click", function () { show(t.getAttribute("data-target")); }); });
+  [].forEach.call(document.querySelectorAll("[data-go]"), function (b) { b.addEventListener("click", function () { show(b.getAttribute("data-go")); }); });
+  window.addEventListener("hashchange", function () { show(location.hash.slice(1), true); });
+
+  /* consignas revisadas, guardadas solo en este navegador */
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { saved = {}; }
+  var chks = [].slice.call(document.querySelectorAll(".chk"));
+  function refresh() {
+    var total = 0, done = 0;
+    for (var s = 1; s <= 5; s++) {
+      var all = chks.filter(function (c) { return c.getAttribute("data-stage") == s; });
+      var ok = all.filter(function (c) { return c.checked; }).length;
+      total += all.length; done += ok;
+      var pct = all.length ? Math.round(ok * 100 / all.length) : 0;
+      [].forEach.call(document.querySelectorAll('[data-fill="' + s + '"]'), function (f) { f.style.width = pct + "%"; });
+      [].forEach.call(document.querySelectorAll('[data-count="' + s + '"]'), function (f) { f.textContent = ok + " de " + all.length; });
+    }
+    document.getElementById("total-count").textContent = done + " de " + total + " consignas revisadas";
+    document.getElementById("total-fill").style.width = (total ? Math.round(done * 100 / total) : 0) + "%";
+  }
+  chks.forEach(function (c) {
+    c.checked = !!saved[c.getAttribute("data-key")];
+    c.addEventListener("change", function () {
+      saved[c.getAttribute("data-key")] = c.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+      refresh();
+    });
+  });
+  refresh();
+
+  /* cuenta regresiva */
+  function days(y, m, d) { var n = new Date(); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 86400000); }
+  function label(n) { return n > 1 ? "Faltan " + n + " días" : n === 1 ? "Falta 1 día" : n === 0 ? "Es hoy" : "Fecha cumplida"; }
+  ["left-hito", "left-hito-2"].forEach(function (i) { document.getElementById(i).textContent = label(days(2026, 12, 3)); });
+  ["left-entrega", "left-entrega-2"].forEach(function (i) { document.getElementById(i).textContent = label(days(2026, 12, 17)); });
+
+  /* autoevaluación */
+  var scores = [].slice.call(document.querySelectorAll(".score"));
+  function sum() {
+    var t = 0;
+    scores.forEach(function (s) { var v = parseInt(s.value, 10), max = parseInt(s.getAttribute("data-max"), 10); if (isNaN(v) || v < 0) v = 0; if (v > max) v = max; t += v; });
+    document.getElementById("score-total").textContent = t;
+  }
+  scores.forEach(function (s) { s.addEventListener("input", sum); }); sum();
+
+  /* galerías */
+  [].forEach.call(document.querySelectorAll("[data-scroll]"), function (b) {
+    b.addEventListener("click", function () {
+      var g = document.getElementById(b.getAttribute("data-scroll"));
+      g.scrollBy({ left: parseInt(b.getAttribute("data-dir"), 10) * g.clientWidth * 0.8, behavior: "smooth" });
+    });
+  });
+  [].forEach.call(document.querySelectorAll(".gallery"), function (g) {
+    g.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); g.scrollBy({ left: (e.key === "ArrowRight" ? 1 : -1) * g.clientWidth * 0.8, behavior: "smooth" }); }
+    });
+  });
+
+  /* gráfico por hora (datos-simulados-pedidos.csv) */
+  var H = [[8,24,83],[9,76,77],[10,83,80],[11,106,84],[12,61,81],[13,57,80],[14,74,80],[15,56,74],[16,64,83],[17,90,86],[18,120,51],[19,93,63],[20,72,46],[21,29,41]];
+  var mode = "ontime";
+  var NS = "http://www.w3.org/2000/svg";
+  function el(tag, attrs, text) { var e = document.createElementNS(NS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+  function drawChart() {
+    var svg = document.getElementById("chart"); if (!svg) return;
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    var cs = getComputedStyle(document.documentElement);
+    var cBrand = cs.getPropertyValue("--brand-400").trim(), cBad = cs.getPropertyValue("--bad").trim();
+    var W = 720, Ht = 280, L = 44, R = 12, T = 18, B = 34, iw = W - L - R, ih = Ht - T - B;
+    var max = mode === "ontime" ? 100 : 125, step = mode === "ontime" ? 25 : 25;
+    for (var v = 0; v <= max; v += step) {
+      var y = T + ih - ih * v / max;
+      svg.appendChild(el("line", { x1: L, x2: W - R, y1: y, y2: y, "class": "grid" }));
+      svg.appendChild(el("text", { x: L - 8, y: y + 4, "text-anchor": "end", "class": "lbl" }, mode === "ontime" ? v + " %" : v));
+    }
+    if (mode === "ontime") { var gy = T + ih - ih * 85 / max; svg.appendChild(el("line", { x1: L, x2: W - R, y1: gy, y2: gy, "class": "goal", "stroke-width": 1.5 })); }
+    var bw = iw / H.length;
+    H.forEach(function (d, i) {
+      var val = mode === "ontime" ? d[2] : d[1];
+      var h = ih * val / max, x = L + i * bw + bw * 0.18, w = bw * 0.64, y = T + ih - h;
+      var r = el("rect", { x: x, y: y, width: w, height: h, rx: 3, fill: d[0] >= 18 ? cBad : cBrand });
+      r.appendChild(el("title", {}, d[0] + " h: " + d[1] + " pedidos, " + d[2] + " % a tiempo"));
+      svg.appendChild(r);
+      svg.appendChild(el("text", { x: x + w / 2, y: y - 5, "text-anchor": "middle", "class": "val", "paint-order": "stroke", stroke: cs.getPropertyValue("--surface").trim(), "stroke-width": 3 }, mode === "ontime" ? val + "%" : val));
+      svg.appendChild(el("text", { x: x + w / 2, y: Ht - 12, "text-anchor": "middle", "class": "lbl" }, d[0] + " h"));
+    });
+    document.getElementById("goal-legend").hidden = mode !== "ontime";
+    document.getElementById("chart-note").textContent = mode === "ontime"
+      ? "A partir de las 18 h el cumplimiento cae del 81 % al 52 %, justo cuando llega el 31 % de los pedidos."
+      : "Los picos son a las 11 h y a las 18 h; la hora con más pedidos (18 h) es también la de peor cumplimiento.";
+  }
+  [].forEach.call(document.querySelectorAll(".seg button"), function (b) {
+    b.addEventListener("click", function () {
+      mode = b.getAttribute("data-mode");
+      [].forEach.call(document.querySelectorAll(".seg button"), function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      drawChart();
+    });
+  });
+  try { window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", drawChart); } catch (e) {}
+
+  /* calculadora de ingresos */
+  var fmt = new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 });
+  var cn = document.getElementById("calc-n"), cp = document.getElementById("calc-plan");
+  function calc() {
+    var n = parseInt(cn.value, 10), p = parseInt(cp.value, 10), inc = n * p, cost = n * 30000;
+    document.getElementById("calc-n-out").textContent = n;
+    document.getElementById("calc-in").textContent = fmt.format(inc);
+    document.getElementById("calc-cost").textContent = fmt.format(cost);
+    document.getElementById("calc-margin").textContent = fmt.format(inc - cost);
+  }
+  cn.addEventListener("input", calc); cp.addEventListener("change", calc); calc();
+
+  show(location.hash.slice(1) || "resumen", true);
+  drawChart();
+})();
+</script>
+</body>
+</html>
